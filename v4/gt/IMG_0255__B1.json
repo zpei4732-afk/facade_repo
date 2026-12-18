@@ -1,0 +1,49 @@
+{
+ "key": "IMG_0255/B1",
+ "image_size": [
+  781,
+  2360
+ ],
+ "floor_lines": [
+  189,
+  770,
+  1366,
+  1997
+ ],
+ "party_walls": [],
+ "openings": [
+  {
+   "x": 243,
+   "y": 350,
+   "w": 417,
+   "h": 276,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 253,
+   "y": 917,
+   "w": 437,
+   "h": 296,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 261,
+   "y": 1491,
+   "w": 455,
+   "h": 311,
+   "type": "window",
+   "grille": false
+  }
+ ],
+ "states": {
+  "B": "unobserved",
+  "T": "present",
+  "A": "absent"
+ },
+ "bays": 1,
+ "group": "M1*3",
+ "notes": "",
+ "labeled_at": "2026-11-30T16:04:37.590Z"
+}

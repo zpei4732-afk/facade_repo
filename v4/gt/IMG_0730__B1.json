@@ -1,0 +1,96 @@
+{
+ "key": "IMG_0730/B1",
+ "image_size": [
+  2159,
+  2379
+ ],
+ "floor_lines": [
+  290,
+  1114,
+  1638
+ ],
+ "party_walls": [],
+ "openings": [
+  {
+   "x": 301,
+   "y": 561,
+   "w": 523,
+   "h": 243,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 1024,
+   "y": 563,
+   "w": 461,
+   "h": 255,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 1680,
+   "y": 558,
+   "w": 451,
+   "h": 258,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 326,
+   "y": 1235,
+   "w": 498,
+   "h": 253,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 1042,
+   "y": 1240,
+   "w": 466,
+   "h": 243,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 1708,
+   "y": 1242,
+   "w": 443,
+   "h": 235,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 358,
+   "y": 1886,
+   "w": 563,
+   "h": 245,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 1064,
+   "y": 1893,
+   "w": 573,
+   "h": 238,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 1743,
+   "y": 1903,
+   "w": 413,
+   "h": 230,
+   "type": "window",
+   "grille": true
+  }
+ ],
+ "states": {
+  "B": "absent",
+  "T": "present",
+  "A": "absent"
+ },
+ "bays": 1,
+ "group": "M1,M2*2",
+ "notes": "",
+ "labeled_at": "2026-11-30T16:05:47.826Z"
+}

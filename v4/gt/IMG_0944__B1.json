@@ -1,0 +1,72 @@
+{
+ "key": "IMG_0944/B1",
+ "image_size": [
+  1596,
+  2362
+ ],
+ "floor_lines": [
+  281,
+  1131,
+  1937
+ ],
+ "party_walls": [],
+ "openings": [
+  {
+   "x": 152,
+   "y": 363,
+   "w": 336,
+   "h": 457,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 134,
+   "y": 1201,
+   "w": 361,
+   "h": 455,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 661,
+   "y": 1198,
+   "w": 333,
+   "h": 462,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 1174,
+   "y": 1201,
+   "w": 348,
+   "h": 477,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 1156,
+   "y": 348,
+   "w": 368,
+   "h": 480,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 651,
+   "y": 343,
+   "w": 346,
+   "h": 477,
+   "type": "window",
+   "grille": false
+  }
+ ],
+ "states": {
+  "B": "present",
+  "T": "present",
+  "A": "absent"
+ },
+ "bays": 1,
+ "group": "M1*2",
+ "notes": "",
+ "labeled_at": "2026-11-30T16:04:55.449Z"
+}

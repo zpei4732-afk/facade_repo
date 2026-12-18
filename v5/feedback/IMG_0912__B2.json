@@ -1,0 +1,13 @@
+{
+ "modules": {
+  "B": {
+   "verdict": "wrong",
+   "note": "裸面水泥"
+  },
+  "A": {
+   "verdict": "wrong",
+   "note": "鐵皮\n有兩色"
+  }
+ },
+ "saved": "2026-12-01T03:59:26.440Z"
+}

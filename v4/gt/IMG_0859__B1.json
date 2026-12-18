@@ -1,0 +1,32 @@
+{
+ "key": "IMG_0859/B1",
+ "image_size": [
+  1742,
+  1891
+ ],
+ "floor_lines": [
+  6,
+  72,
+  235,
+  400,
+  567,
+  731,
+  898,
+  1065,
+  1234,
+  1393,
+  1573,
+  1742
+ ],
+ "party_walls": [],
+ "openings": [],
+ "states": {
+  "B": "absent",
+  "T": "present",
+  "A": "absent"
+ },
+ "bays": 1,
+ "group": "M1*11",
+ "notes": "",
+ "labeled_at": "2026-11-30T15:24:21.487Z"
+}

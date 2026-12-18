@@ -1,0 +1,25 @@
+{
+ "key": "IMG_0951/B1",
+ "image_size": [
+  986,
+  2390
+ ],
+ "floor_lines": [
+  50,
+  236,
+  745,
+  1240,
+  1781
+ ],
+ "party_walls": [],
+ "openings": [],
+ "states": {
+  "B": "present",
+  "T": "present",
+  "A": "absent"
+ },
+ "bays": 1,
+ "group": "M1*3",
+ "notes": "",
+ "labeled_at": "2026-11-30T15:23:21.070Z"
+}

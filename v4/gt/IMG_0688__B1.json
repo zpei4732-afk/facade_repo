@@ -1,0 +1,98 @@
+{
+ "key": "IMG_0688/B1",
+ "image_size": [
+  879,
+  2255
+ ],
+ "floor_lines": [
+  161,
+  349,
+  819,
+  1296,
+  1752
+ ],
+ "party_walls": [],
+ "openings": [
+  {
+   "x": 624,
+   "y": 404,
+   "w": 190,
+   "h": 263,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 624,
+   "y": 874,
+   "w": 188,
+   "h": 259,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 363,
+   "y": 874,
+   "w": 185,
+   "h": 259,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 363,
+   "y": 401,
+   "w": 183,
+   "h": 266,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 112,
+   "y": 406,
+   "w": 176,
+   "h": 256,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 114,
+   "y": 874,
+   "w": 161,
+   "h": 266,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 112,
+   "y": 1344,
+   "w": 171,
+   "h": 275,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 373,
+   "y": 1341,
+   "w": 171,
+   "h": 278,
+   "type": "arch",
+   "grille": false
+  },
+  {
+   "x": 629,
+   "y": 1336,
+   "w": 183,
+   "h": 275,
+   "type": "arch",
+   "grille": false
+  }
+ ],
+ "states": {
+  "B": "present",
+  "T": "present",
+  "A": "absent"
+ },
+ "bays": 1,
+ "group": "M1*3",
+ "notes": "",
+ "labeled_at": "2026-11-30T16:00:57.133Z"
+}

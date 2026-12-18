@@ -1,0 +1,22 @@
+{
+ "key": "IMG_0609/B1",
+ "image_size": [
+  1117,
+  2277
+ ],
+ "floor_lines": [
+  642,
+  1445
+ ],
+ "party_walls": [],
+ "openings": [],
+ "states": {
+  "B": "present",
+  "T": "present",
+  "A": "present"
+ },
+ "bays": 1,
+ "group": "M1*1",
+ "notes": "",
+ "labeled_at": "2026-11-30T15:22:22.277Z"
+}

@@ -1,0 +1,49 @@
+{
+ "key": "IMG_0816/B1",
+ "image_size": [
+  752,
+  2383
+ ],
+ "floor_lines": [
+  188,
+  735,
+  1272,
+  1894
+ ],
+ "party_walls": [],
+ "openings": [
+  {
+   "x": 105,
+   "y": 253,
+   "w": 592,
+   "h": 293,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 110,
+   "y": 798,
+   "w": 577,
+   "h": 288,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 105,
+   "y": 1327,
+   "w": 584,
+   "h": 288,
+   "type": "window",
+   "grille": false
+  }
+ ],
+ "states": {
+  "B": "unobserved",
+  "T": "present",
+  "A": "absent"
+ },
+ "bays": 1,
+ "group": "M1*3",
+ "notes": "",
+ "labeled_at": "2026-11-30T16:05:18.580Z"
+}

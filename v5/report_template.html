@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>立面分析 v5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f4f1; --panel:#ffffff; --ink:#1f2328; --ink2:#5b616b; --line:#dedbd4; --soft:#ecebe6;
+  --accent:#2f5d8a; --red:#c0392b; --yellow:#c9a227; --green:#3c8d5a;
+  --B:#e8a15b; --M:#5b8fd1; --M2:#8a6fd1; --T:#9b59b6; --A:#5aa36b;
+  --ph:640px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:20;background:#1f2a36;color:#eef2f6;display:flex;align-items:center;gap:18px;padding:10px 20px;flex-wrap:wrap}
+header h1{font-size:17px;margin:0;font-weight:700;letter-spacing:.02em}
+header .meta{font-size:12px;color:#aab6c3}
+header nav{margin-left:auto;display:flex;gap:4px}
+header nav a{color:#dfe7ef;padding:6px 12px;border-radius:6px;font-size:14px}
+header nav a.on{background:#3a4b5d;color:#fff}
+main{max-width:1680px;margin:0 auto;padding:18px 20px 60px}
+.strip{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:140px}
+.kpi b{display:block;font-size:20px;font-weight:700}
+.kpi span{font-size:12px;color:var(--ink2)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px}
+.tools input[type=search]{padding:7px 10px;border:1px solid var(--line);border-radius:6px;min-width:220px;font:inherit}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:13px;user-select:none}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+select{padding:6px 8px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+.card:hover{border-color:var(--accent);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card .th{height:210px;background:#e9e7e1;display:flex;align-items:center;justify-content:center;position:relative}
+.card .th img{max-height:100%;max-width:100%}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
+.dot.red{background:var(--red)} .dot.yellow{background:var(--yellow)} .dot.green{background:var(--green)}
+.card .th .dot{position:absolute;top:8px;right:8px}
+.card .th .ver{position:absolute;top:6px;left:6px;font-size:11px;background:rgba(0,0,0,.6);color:#fff;border-radius:4px;padding:0 6px}
+.card .tx{padding:6px 9px 8px;font-size:12px}
+.card .tx b{font-size:13px}
+.card .tx .st{color:var(--ink2)}
+h2{font-size:20px;margin:6px 0 2px}
+h3{font-size:15px;margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.badge{font-size:12px;border-radius:4px;padding:1px 8px;background:var(--soft);color:var(--ink2)}
+.badge.warn{background:#fbefd5;color:#7a5a00} .badge.bad{background:#f7dcd8;color:#8a2116} .badge.good{background:#dcefe2;color:#20573a}
+.conf{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0 14px}
+.conf ul{margin:0;padding-left:18px}
+.panels{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.pan{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px;width:min-content;min-width:200px}
+.pan .cap{flex-wrap:wrap}
+.pan .cap{font-size:12px;color:var(--ink2);display:flex;justify-content:space-between;gap:2px 8px;margin-bottom:4px;height:44px;align-items:flex-start;overflow:hidden}
+.pan .stage{position:relative;height:var(--ph);display:inline-block}
+.pan .stage>img,.pan .stage>object,.pan .stage>svg{height:var(--ph);display:block}
+.pan .stage .ov{position:absolute;left:0;top:0;height:100%;width:100%;pointer-events:none}
+.hline{position:absolute;left:0;right:0;height:0;border-top:1.5px dashed #ff2d55;pointer-events:none;display:none}
+.hlab{position:absolute;right:2px;transform:translateY(-100%);font-size:11px;background:#ff2d55;color:#fff;padding:0 4px;border-radius:3px;display:none;pointer-events:none}
+.legend{display:flex;gap:4px 8px;flex-wrap:wrap;font-size:11px;color:var(--ink2);margin-top:4px;min-width:150px}
+.legend i{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin-right:3px;border:1px solid rgba(0,0,0,.2)}
+.row2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px}
+#three{width:100%;height:560px;border-radius:6px;background:#e7ebef;position:relative}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0} .seg button.on{background:var(--accent);color:#fff}
+.elevbox{max-height:560px;overflow:auto;text-align:center}
+.elevbox img{max-width:100%}
+table.mods{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+table.mods th,table.mods td{padding:8px 10px;border-bottom:1px solid var(--soft);vertical-align:top;text-align:left;font-size:13px}
+table.mods th{background:#f0eee9;font-weight:500;color:var(--ink2);font-size:12px}
+.role{display:inline-block;min-width:34px;text-align:center;color:#fff;border-radius:4px;padding:1px 6px;font-weight:700}
+.fx{color:#8a8f96;font-size:12px}
+.mats{display:flex;gap:10px;flex-wrap:wrap}
+.mat{width:132px;font-size:11px;line-height:1.35}
+.mat .sw{width:132px;height:132px;border-radius:4px;border:1px solid var(--line);background-size:cover;background-position:center;position:relative}
+.mat .sw em{position:absolute;left:0;bottom:0;right:0;height:18px;font-style:normal}
+.bar{display:flex;height:10px;border-radius:3px;overflow:hidden;width:120px;background:var(--soft);margin:3px 0}
+.bar i{display:block;height:100%}
+.fb label{display:inline-flex;align-items:center;gap:3px;margin-right:8px;cursor:pointer}
+.fb textarea{width:100%;min-height:42px;font:inherit;font-size:12px;border:1px solid var(--line);border-radius:4px;padding:4px}
+.btn{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:6px;padding:6px 14px;font:inherit;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--accent)}
+.checks li{margin:3px 0}
+.lv{display:inline-block;width:46px;font-size:11px;text-align:center;border-radius:3px;margin-right:6px}
+.lv.fail{background:#f7dcd8;color:#8a2116}.lv.warn{background:#fbefd5;color:#7a5a00}.lv.ok{background:#dcefe2;color:#20573a}.lv.info{background:var(--soft);color:var(--ink2)}
+details summary{cursor:pointer;color:var(--accent)}
+.mt{border-collapse:collapse;background:var(--panel)}
+.mt th,.mt td{border:1px solid var(--line);padding:6px;vertical-align:top;font-size:12px}
+.mt th{background:#f0eee9}
+.mt .tiles{display:flex;flex-wrap:wrap;gap:6px;max-width:520px}
+.tile{width:84px;font-size:10px;cursor:pointer}
+.tile div{width:84px;height:84px;border-radius:3px;background-size:cover;border:1px solid var(--line)}
+.charts{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:14px}
+.muted{color:var(--ink2)}
+.toast{position:fixed;bottom:18px;right:18px;background:#1f2a36;color:#fff;padding:8px 14px;border-radius:6px;display:none;z-index:50}
+@media (max-width:900px){.row2{grid-template-columns:1fr}}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<header>
+  <h1>台灣立面模組化 · 分析報告</h1>
+  <span class="meta" id="meta"></span>
+  <nav><a href="#/" data-t="idx">建物</a><a href="#/materials" data-t="mat">材質</a><a href="#/stats" data-t="sta">統計</a><a href="#/method" data-t="met">方法</a></nav>
+</header>
+<main id="app"><p class="muted">載入中…</p></main>
+<div class="toast" id="toast"></div>
+<script type="module">
+import * as THREE from "three";
+import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
+import {OrbitControls} from "three/addons/controls/OrbitControls.js";
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const enc = p => p ? p.split("/").map(encodeURIComponent).join("/") : "";
+const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
+const ROLEC = {B:"var(--B)", M:"var(--M)", T:"var(--T)", A:"var(--A)"};
+const STATE = {present:"清楚", unobserved:"看不清 / 局部", absent:"看不到"};
+let D, ITEMS, BYKEY = {};
+const state = {q:"", f:new Set(), sort:"key"};
+try { const s = JSON.parse(localStorage.getItem("v5filters")||"{}"); state.q = s.q||""; state.f = new Set(s.f||[]); state.sort = s.sort||"key"; } catch(e) {}
+const save = () => { try { localStorage.setItem("v5filters", JSON.stringify({q:state.q, f:[...state.f], sort:state.sort})); } catch(e) {} };
+const toast = t => { const el = document.getElementById("toast"); el.textContent = t; el.style.display = "block"; setTimeout(() => el.style.display = "none", 2200); };
+
+function stackText(r) {
+  return r.stack.filter(e => e.state !== "absent").map(e => {
+    if (e.state !== "present") return `<span class="muted" title="看不清 / 局部">(${e.role})</span>`;
+    if (e.group) return `${e.group.join("+")}${(e.n_draw||e.n) > 1 ? "×" + (e.n_draw||e.n) : ""}`;
+    return e.role;
+  }).join(" + ");
+}
+
+const FILTERS = [
+  ["v5", "v5 已跑", r => r.v5], ["corner", "轉角", r => r.corner.annotated || r.corner.side_faces?.length || Object.values(r.corner.detected||{}).some(s => s.corner)],
+  ["A", "有頂加", r => r.stack.some(e => e.role === "A" && e.exists)], ["auto", "分層自動", r => r.method && r.method !== "manual"],
+  ["check", "需檢查 (紅 / 黃)", r => r.conf.level !== "green"], ["night", "夜拍", r => r.night]];
+
+function viewIndex() {
+  const h = D.head;
+  const app = document.getElementById("app");
+  const ce = h.corner_eval || {};
+  app.innerHTML = `
+  <div class="strip">
+    <div class="kpi"><b>${h.n}</b><span>立面 (v5 已跑 ${h.n_v5})</span></div>
+    <div class="kpi"><b>${pct(h.level_agree_mean)}</b><span>3D 與深度層級一致 (門檻 80%)</span></div>
+    <div class="kpi"><b>${h.mandatory ?? "—"}</b><span>≥ 30 cm 結構建出 (門檻全部)</span></div>
+    <div class="kpi"><b>${h.gt_tune ? (h.gt_tune.floor_err_med_m ?? "—") + " / " + (h.gt_heldout?.floor_err_med_m ?? "—") + " m" : "—"}</b><span>樓板線誤差 調參 / 保留組 (人工標註)</span></div>
+    <div class="kpi"><b>${ce.recall ?? "—"}</b><span>轉角偵測 · 誤報 ${ce.false_pos ?? "—"} · 位置 ${ce["fold_err_ok(<0.3m)"] ?? "—"}</span></div>
+    <div class="kpi"><b>${(h.feedback.right||0)} / ${(h.feedback.wrong||0)}</b><span>你的回饋 對 / 錯</span></div>
+  </div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="搜尋 編號 / 名稱" value="${esc(state.q)}">
+    ${FILTERS.map(([k, t]) => `<span class="chip ${state.f.has(k) ? "on" : ""}" data-f="${k}">${t}</span>`).join("")}
+    <select id="sort">${[["key","依編號"],["conf","依信心 (低→高)"],["floors","依樓層數"],["score","依層級一致率"]].map(([v,t]) => `<option value="${v}" ${state.sort===v?"selected":""}>${t}</option>`).join("")}</select>
+    <span class="muted" id="cnt"></span>
+  </div>
+  <div class="grid" id="grid"></div>`;
+  const draw = () => {
+    let L = ITEMS.filter(r => (!state.q || (r.key + r.name).toLowerCase().includes(state.q.toLowerCase())) &&
+                              [...state.f].every(k => FILTERS.find(f => f[0] === k)[2](r)));
+    const cr = {red:0, yellow:1, green:2};
+    const fl = r => r.stack.reduce((a, e) => a + (e.state === "present" ? (e.group ? (e.n_draw||e.n||1) * e.group.length : 1) : 0), 0);
+    if (state.sort === "conf") L.sort((a, b) => cr[a.conf.level] - cr[b.conf.level]);
+    if (state.sort === "floors") L.sort((a, b) => fl(b) - fl(a));
+    if (state.sort === "score") L.sort((a, b) => (a.score5?.level_agree ?? 2) - (b.score5?.level_agree ?? 2));
+    document.getElementById("cnt").textContent = `${L.length} 個`;
+    document.getElementById("grid").innerHTML = L.map(r => `
+      <div class="card" data-k="${esc(r.key)}">
+        <div class="th"><img loading="lazy" src="${enc(r.thumb)}" alt=""><span class="dot ${r.conf.level}" title="${esc(r.conf.reasons.join("；"))}"></span>
+          <span class="ver">${r.v5 ? "v5" : "v4"}</span></div>
+        <div class="tx"><b>${esc(r.key)}</b> ${esc(r.name)}<div class="st">${stackText(r)}</div></div>
+      </div>`).join("");
+    document.querySelectorAll(".card").forEach(c => c.onclick = () => location.hash = "#/b/" + encodeURIComponent(c.dataset.k));
+  };
+  document.getElementById("q").oninput = e => { state.q = e.target.value; save(); draw(); };
+  document.getElementById("sort").onchange = e => { state.sort = e.target.value; save(); draw(); };
+  document.querySelectorAll(".chip").forEach(c => c.onclick = () => { const k = c.dataset.f; state.f.has(k) ? state.f.delete(k) : state.f.add(k); c.classList.toggle("on"); save(); draw(); });
+  draw();
+}
+
+// ------------------------------------------------------------------ building page
+function bandsSvg(r) {
+  const [W, H] = r.size, fs = Math.max(18, W / 22);
+  const col = n => n === "B" ? "var(--B)" : n === "T" ? "var(--T)" : n === "A" ? "var(--A)" : n === "M2" ? "var(--M2)" : "var(--M)";
+  return `<svg class="ov" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">` + r.bands.map(b => {
+    const c = b.module ? col(b.module) : "#888";
+    return `<rect x="0" y="${b.y0}" width="${W}" height="${b.y1 - b.y0}" fill="${c}" fill-opacity="${b.module ? .33 : .15}" stroke="#000" stroke-width="${W/300}"/>` +
+           `<text x="${W*0.02}" y="${b.y0 + fs * 1.1}" font-size="${fs}" fill="#fff" stroke="#000" stroke-width="${fs/9}" paint-order="stroke" font-weight="700">${b.module || (b.role + (b.partial ? " 局部" : " (無模組)"))}</text>`;
+  }).join("") + `</svg>`;
+}
+
+function panel(title, inner, extra = "", legend = "") {
+  return `<div class="pan"><div class="cap"><span>${title}</span>${extra}</div><div class="stage">${inner}<div class="hline"></div><div class="hlab"></div></div>${legend ? `<div class="legend">${legend}</div>` : ""}</div>`;
+}
+
+function viewBuilding(key) {
+  const r = BYKEY[key];
+  const app = document.getElementById("app");
+  if (!r) { app.innerHTML = `<p>找不到 ${esc(key)}</p>`; return; }
+  const I = r.img;
+  const corner = r.corner, cd = corner.detected || {};
+  const cornerBadges = Object.entries(cd).filter(([s, v]) => v.corner).map(([s, v]) => `<span class="badge">偵測轉角：${s === "left" ? "左" : "右"} ${({right:"直角",chamfer:"斜切",curved:"圓弧"})[v.type] || ""}${v.radius_m ? " R≈" + v.radius_m + " m" : ""}</span>`).join("");
+  const s5 = r.score5;
+  const legendLv = [["D-1","#3168b0","凹入 < −6 cm"],["D0","#f0f0f0","牆面 ±6 cm"],["D+1","#fdcda0","凸 6–20 cm"],["D+2","#ef824a","凸 20–60 cm"],["D+3","#b22222","凸 ≥ 60 cm"],["?","#c8c8c8","未知 (招牌 / 遮擋)"]]
+      .map(([k, c, t]) => `<span><i style="background:${c}"></i>${k} ${t}</span>`).join("");
+  const sil = r.silhouette;
+  app.innerHTML = `
+  <a href="#/">← 全部建物</a>
+  <h2>${esc(r.key)} <span class="muted" style="font-weight:400">${esc(r.name)}</span></h2>
+  <div class="badges">
+    <span class="badge ${r.v5 ? "good" : "warn"}">${r.v5 ? "v5" : "只有 v4"}</span>
+    ${r.light ? `<span class="badge ${r.night ? "warn" : ""}">${esc(r.light)}</span>` : ""}
+    ${r.same_as ? `<span class="badge">同棟：${esc(r.same_as)}</span>` : ""}
+    ${corner.annotated ? `<span class="badge">轉角第二面 → ${esc(corner.annotated.main)}</span>` : ""}
+    ${cornerBadges}
+    ${sil ? `<span class="badge">頂部外擴 +${sil.extension_m} m${sil.new_A ? " (判為頂加)" : ""}${sil.truncated_top_by_photo ? " · 照片切到" : ""}</span>` : ""}
+    <span class="badge">${r.bays.count} 開間 · 寬 ${(r.modules[0]?.w ?? 0).toFixed(2)} m · ${r.ppm.toFixed(0)} px/m</span>
+  </div>
+  <div class="conf"><span class="dot ${r.conf.level}" style="margin-top:4px"></span>
+    <div><b>${({green:"可信", yellow:"需要看一下", red:"有錯誤"})[r.conf.level]}</b>
+    ${r.conf.reasons.length ? `<ul>${r.conf.reasons.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : `<div class="muted">自動檢查都通過</div>`}</div></div>
+
+  <div class="tools"><span class="muted">圖高</span><input type="range" id="ph" min="300" max="900" value="${parseInt(getComputedStyle(document.documentElement).getPropertyValue("--ph"))}">
+    <span class="muted">滑鼠移到任一張圖，所有圖同步畫出同一條水平線 (含離地高度)</span></div>
+  <div class="panels" id="panels">
+    ${panel("原圖 (外擴後的分析範圍)", `<img src="${enc(I.orig)}">`)}
+    ${I.clean ? panel("乾淨立面 (拖曳比較原圖)", `<img src="${enc(I.orig)}"><img id="cl" src="${enc(I.clean)}" class="ov" style="clip-path:inset(0 0 0 50%)">`,
+        `<input type="range" id="cmp" min="0" max="100" value="50" style="width:110px">`,
+        r.modules.filter(m => m.clean).map(m => `<span>${m.name}：照片 ${pct(m.clean.photo)} · 副本 ${pct(m.clean.copy)} · 模型 ${pct(m.clean.model)}</span>`).join("")) : ""}
+    ${panel("分層 B / M / T / A", `<img src="${enc(I.clean || I.orig)}">${bandsSvg(r)}`)}
+    ${I.levels ? panel("深度層級 (同型樓層疊加)", `<img src="${enc(I.levels)}">`, I.levelsPix ? `<label class="muted"><input type="checkbox" id="lvpix"> 逐像素</label>` : "", legendLv) : ""}
+    ${I.overlay ? panel("立面圖疊在乾淨立面上", `<img src="${enc(I.clean || I.orig)}"><img src="${enc(I.overlay)}" class="ov" id="ovl" style="opacity:.85">`,
+        `<input type="range" id="ovo" min="0" max="100" value="85" style="width:90px">`,
+        `<span><i style="background:#ffd60a"></i>樓板線</span><span><i style="background:#00b7ff"></i>開口 / 開間</span><span><i style="background:#ff3b30"></i>深度結構</span>`) : ""}
+  </div>
+  ${I.wide ? `<details style="margin-top:8px"><summary>看完整外擴原圖 (天空、建物輪廓、側面突出候選)</summary><img src="${enc(I.wide)}" style="max-width:100%;margin-top:6px"></details>` : ""}
+  ${I.corner ? `<details><summary>轉角偵測檢查圖 (綠 = 本面水平線，紫 = 另一面的斜線，黃 = 折線)</summary><img src="${enc(I.corner)}" style="max-width:100%;margin-top:6px"></details>` : ""}
+
+  <div class="row2">
+    <div class="box"><div class="cap" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+      <b>3D 重建 (Geometry Nodes)</b>
+      <span class="seg" id="mode"><button data-m="tex" class="on">貼圖</button><button data-m="scheme">配色方案</button><button data-m="diff">深度差異</button></span></div>
+      <div id="three">${I.glb ? "" : `<p class="muted" style="padding:20px">還沒有 3D 模型 (Blender 重建未跑)。${I.gnFront ? `<br><img src="${enc(I.gnFront)}" style="max-height:480px">` : ""}</p>`}</div>
+      <div class="muted" style="font-size:12px;margin-top:4px">${s5 ? `3D 與深度層級一致 <b>${pct(s5.level_agree)}</b> · ≥ 30 cm 結構 <b>${s5.mandatory_found}/${s5.mandatory_total}</b>${s5.mandatory_missing?.length ? " · 缺：" + s5.mandatory_missing.map(m => `${m.w_m}×${m.h_m} m @ ${m.y_m} m`).join("、") : ""}` : "尚無 3D 分數"}
+      ${corner.built ? ` · 轉角模組：${({chamfer:"斜切",curved:"圓弧"})[corner.built.type]} ${corner.built.radius_m} m` : ""}</div></div>
+    <div class="box"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b>立面圖${r.elev_simplified ? " (簡化)" : ""}</b>
+      <span class="seg" id="ev"><button data-e="full" class="on">完整</button>${I.elevType ? `<button data-e="type">型別 (GN 輸入)</button>` : ""}</span></div>
+      <div class="elevbox"><img id="elevimg" src="${enc(I.elev)}"></div>
+      <div class="legend" style="max-width:none"><span><i style="background:#f6d7b0"></i>B 一樓</span><span><i style="background:#cfe3f7"></i>M 中層</span><span><i style="background:#e3d3f2"></i>T 頂部</span><span><i style="background:#d8ead2"></i>A 頂加</span>
+        <span><i style="background:#9a9a9a"></i>深灰 = 凸出越多</span><span>實線 = 深度實測 · 虛線 = 類別預設</span><span>橘線 = 照片中的建物上緣</span></div></div>
+  </div>
+
+  <h3>模組</h3>
+  <table class="mods"><thead><tr><th>模組</th><th>高</th><th>開口配置</th><th>深度結構</th><th>牆面材質 (樣本取自原始照片、正面校正)</th><th>清潔度</th><th>回饋</th></tr></thead>
+  <tbody>${r.modules.map(m => {
+    const n = (r.stack.find(e => e.group && e.group.includes(m.name)) || {});
+    const reps = n.n_draw || n.n;
+    const cl = m.clean;
+    return `<tr>
+      <td><span class="role" style="background:${ROLEC[m.role]}">${m.name}</span>${reps > 1 ? ` ×${reps}` : ""}${m.default ? `<div class="fx">預設女兒牆</div>` : ""}${m.excluded ? `<div class="badge bad">高度不合理，不進型別庫</div>` : ""}</td>
+      <td>${m.h.toFixed(2)} m</td>
+      <td>${esc(m.layout)}${Object.keys(m.fixtures).length ? `<div class="fx">附屬物 (不重建)：${Object.entries(m.fixtures).map(([k, v]) => k + " " + v).join("、")}</div>` : ""}</td>
+      <td>${esc(m.depth)}${m.mandatory ? `<div class="fx">≥ 30 cm：${m.mandatory} 處</div>` : ""}</td>
+      <td><div class="mats">${m.materials.map(t => `<div class="mat">
+          <div class="sw" style="${t.sample ? `background-image:url('${enc(t.sample)}')` : `background:${t.hex}`}"><em style="background:${t.hex}"></em></div>
+          <b>${t.name ? esc(t.name.zh) + `<span class="muted" title="${esc(t.name.method)}"> ?</span>` : "—"}</b> ${pct(t.share)}<br>
+          ${t.hex} · ${esc(t.munsell)}${t.period_mm && t.period_mm.some(v => v) ? `<br>週期 ${t.period_mm.map(v => v ?? "—").join(" × ")} mm` : ""}
+          ${t.size_m ? `<br><span class="muted">樣本 ${t.size_m[0]}×${t.size_m[1]} m · ${t.px_per_m} px/m</span>` : ""}</div>`).join("") || `<span class="muted">牆面不可見</span>`}</div></td>
+      <td>${cl ? `<div class="bar" title="照片 / 副本 / 模型"><i style="width:${cl.photo*100}%;background:#6aa36f"></i><i style="width:${cl.copy*100}%;background:#e3b448"></i><i style="width:${cl.model*100}%;background:#c0392b"></i></div>
+          照片 ${pct(cl.photo)}<br>副本 ${pct(cl.copy)}<br>模型 ${pct(cl.model)}${cl.palette_ok ? "" : `<div class="badge bad">不進色票</div>`}` : "—"}</td>
+      <td class="fb" data-m="${m.name}"><label><input type="radio" name="fb_${m.name}" value="right">對</label><label><input type="radio" name="fb_${m.name}" value="wrong">錯</label>
+          <textarea placeholder="哪裡錯？(選填)"></textarea></td></tr>`;
+  }).join("")}</tbody></table>
+  <div style="margin:8px 0 0;display:flex;gap:10px;align-items:center"><button class="btn" id="fbsave">儲存回饋</button><span class="muted" id="fbmsg">標「錯」的模組會自動進人工標註待辦清單 (v5/gt_todo.json)</span></div>
+
+  <h3>自動檢查</h3>
+  <ul class="checks">${r.checks.map(c => `<li><span class="lv ${c.level}">${({fail:"錯誤",warn:"注意",ok:"通過",info:"資訊"})[c.level]}</span><b>${c.code}</b> ${esc(c.msg)}</li>`).join("") || "<li class=muted>沒有檢查結果</li>"}</ul>
+  ${r.gt ? `<h3>對照人工標註</h3><div class="muted">樓板線誤差 ${r.gt.floor_err_med_m ?? "—"} m · B ${r.gt.B} · T ${r.gt.T} · A ${r.gt.A} · 中層 ${esc(r.gt.M_pred)} (標註 ${esc(r.gt.M_gt)})${r.gt.open_P != null ? ` · 開口 P ${r.gt.open_P} / R ${r.gt.open_R}` : ""}</div>` : ""}
+  <details style="margin-top:10px"><summary>分層依據</summary><ul>${r.evidence_notes.map(t => `<li>${esc(t)}</li>`).join("")}</ul></details>`;
+
+  // hover line synced over all panels
+  const pans = [...document.querySelectorAll("#panels .stage")];
+  const H = r.size[1];
+  pans.forEach(p => {
+    p.onmousemove = e => { const b = p.getBoundingClientRect(); const f = (e.clientY - b.top) / b.height;
+      pans.forEach(q => { const l = q.querySelector(".hline"), t = q.querySelector(".hlab"); l.style.display = t.style.display = "block";
+        l.style.top = t.style.top = (f * 100) + "%"; t.textContent = ((H - f * H) / r.ppm).toFixed(2) + " m"; }); };
+    p.onmouseleave = () => pans.forEach(q => { q.querySelector(".hline").style.display = q.querySelector(".hlab").style.display = "none"; });
+  });
+  document.getElementById("ph").oninput = e => document.documentElement.style.setProperty("--ph", e.target.value + "px");
+  const cmp = document.getElementById("cmp"); if (cmp) cmp.oninput = e => document.getElementById("cl").style.clipPath = `inset(0 0 0 ${e.target.value}%)`;
+  const ovo = document.getElementById("ovo"); if (ovo) ovo.oninput = e => document.getElementById("ovl").style.opacity = e.target.value / 100;
+  const lvp = document.getElementById("lvpix"); if (lvp) lvp.onchange = e => { const im = lvp.closest(".pan").querySelector(".stage img"); im.src = enc(e.target.checked ? I.levelsPix : I.levels); };
+  document.querySelectorAll("#ev button").forEach(b => b.onclick = () => { document.querySelectorAll("#ev button").forEach(x => x.classList.remove("on")); b.classList.add("on");
+    document.getElementById("elevimg").src = enc(b.dataset.e === "type" ? I.elevType : I.elev); });
+  // feedback
+  fetch("/feedback?key=" + encodeURIComponent(r.key)).then(x => x.ok ? x.json() : null).then(J => {
+    if (!J || !J.modules) return;
+    for (const [m, v] of Object.entries(J.modules)) { const td = document.querySelector(`.fb[data-m="${m}"]`); if (!td) continue;
+      const rb = td.querySelector(`input[value="${v.verdict}"]`); if (rb) rb.checked = true; td.querySelector("textarea").value = v.note || ""; }
+  }).catch(() => {});
+  document.getElementById("fbsave").onclick = () => {
+    const mods = {};
+    document.querySelectorAll(".fb").forEach(td => { const v = td.querySelector("input:checked"); if (v) mods[td.dataset.m] = {verdict: v.value, note: td.querySelector("textarea").value}; });
+    fetch("/feedback?key=" + encodeURIComponent(r.key), {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({modules: mods, saved: new Date().toISOString()})})
+      .then(x => x.ok ? x.json() : Promise.reject(x.status)).then(j => toast(`已儲存 (${Object.keys(mods).length} 個模組；待標清單 ${j.todo} 棟)`))
+      .catch(e => toast("儲存失敗：請從 http://127.0.0.1:8766/v5/report/ 開啟 (" + e + ")"));
+  };
+  if (I.glb) three(r);
+}
+
+// ------------------------------------------------------------------ three.js viewer
+let RENDERER = null;
+function three(r) {
+  const host = document.getElementById("three");
+  if (RENDERER) { RENDERER.dispose(); RENDERER = null; }
+  const W = host.clientWidth, H = host.clientHeight;
+  const ren = new THREE.WebGLRenderer({antialias: true}); RENDERER = ren;
+  ren.setPixelRatio(Math.min(2, devicePixelRatio)); ren.setSize(W, H); ren.outputColorSpace = THREE.SRGBColorSpace;
+  host.innerHTML = ""; host.appendChild(ren.domElement);
+  const sc = new THREE.Scene(); sc.background = new THREE.Color(0xe7ebef);
+  const cam = new THREE.PerspectiveCamera(35, W / H, 0.1, 500);
+  sc.add(new THREE.HemisphereLight(0xffffff, 0x8a8f96, 1.1));
+  const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(-8, 14, 12); sc.add(sun);
+  const ctl = new OrbitControls(cam, ren.domElement); ctl.enableDamping = true;
+  const slots = r.slots || {};
+  new GLTFLoader().load(enc(r.img.glb), g => {
+    const root = g.scene; sc.add(root);
+    const box = new THREE.Box3().setFromObject(root), c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+    const t = Math.tan(THREE.MathUtils.degToRad(cam.fov / 2));
+    const dist = 1.15 * Math.max(s.y / (2 * t), s.x / (2 * t * cam.aspect)) + s.z;
+    const dir = new THREE.Vector3(-0.45, 0.12, 1).normalize();
+    ctl.target.copy(c); cam.position.copy(c).addScaledVector(dir, dist); ctl.update();
+    const orig = new Map();
+    root.traverse(o => { if (o.isMesh) orig.set(o, o.material); });
+    const role = n => { const m = /_(B|M\d|T|A)$/.exec(n || ""); return m ? m[1][0] : "M"; };
+    let diff = null;
+    if (r.img.levelDiff && r.score5 && r.score5.grid) {
+      const gr = r.score5.grid, xo = (r.img.glbMeta && r.img.glbMeta.x_offset) || 0;
+      const w = gr.nx * gr.step, h = gr.nz * gr.step;
+      const tx = new THREE.TextureLoader().load(enc(r.img.levelDiff)); tx.colorSpace = THREE.SRGBColorSpace;
+      diff = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({map: tx, transparent: true, opacity: .85, side: THREE.DoubleSide}));
+      diff.position.set(gr.x0 - xo + w / 2, gr.zmax - h / 2, box.max.z + 0.05); diff.visible = false; sc.add(diff);
+    }
+    const setMode = m => {
+      root.traverse(o => {
+        if (!o.isMesh) return;
+        const om = orig.get(o);
+        if (m === "scheme") {
+          const mats = (Array.isArray(om) ? om : [om]).map(mm => {
+            const n = mm.name || ""; const sl = n.startsWith("v4_") ? n.slice(3) : "wall_" + role(n);
+            return new THREE.MeshStandardMaterial({color: new THREE.Color(slots[sl] || "#b8b2a6"), roughness: .85});
+          });
+          o.material = Array.isArray(om) ? mats : mats[0];
+        } else o.material = om;
+      });
+      if (diff) diff.visible = m === "diff";
+    };
+    document.querySelectorAll("#mode button").forEach(b => b.onclick = () => { document.querySelectorAll("#mode button").forEach(x => x.classList.remove("on")); b.classList.add("on"); setMode(b.dataset.m); });
+  }, undefined, e => { host.innerHTML = `<p class="muted" style="padding:20px">3D 模型載入失敗：${esc(e.message || e)}</p>`; });
+  (function loop() { if (RENDERER !== ren) return; ctl.update(); ren.render(sc, cam); requestAnimationFrame(loop); })();
+}
+
+// ------------------------------------------------------------------ materials page
+function viewMaterials() {
+  const rows = {}; const roles = ["B", "M", "T", "A"];
+  ITEMS.filter(r => r.v5).forEach(r => r.modules.forEach(m => m.materials.forEach(t => {
+    if (!t.sample) return;
+    const nm = t.name ? t.name.zh : "未命名";
+    const dark = t.lab && t.lab[0] < 20;
+    const k = dark ? "暗部 (不進色票)" : nm;
+    rows[k] = rows[k] || {}; (rows[k][m.role] = rows[k][m.role] || []).push({...t, key: r.key, mod: m.name, night: r.night, ok: !m.clean || m.clean.palette_ok});
+  })));
+  const names = Object.keys(rows).sort((a, b) => Object.values(rows[b]).flat().length - Object.values(rows[a]).flat().length);
+  const CLASSES = ["二丁掛", "小口磚", "馬賽克", "方磚", "洗石子", "磨石子", "水泥漆", "石材", "清水磚", "鐵皮", "鋁板", "玻璃"];
+  document.getElementById("app").innerHTML = `<h2>材質 × 模組角色</h2>
+  <p class="muted">每格是一個實際取樣 (原始照片正面校正後的最大乾淨區塊)。名稱：<b>人工</b> = 你標的；<b>?</b> = CLIP 零樣本暫定 (常錯)；標滿 30 個後，沒標的改用你標註的最近鄰。夜拍、模型補洞 > 30 % 的樣本以虛框表示，不進指引色票。</p>
+  <div class="tools"><label class="chip" id="lblmode"><input type="checkbox" id="lbl" style="margin-right:6px">標名稱模式 (點樣本選名稱)</label><span class="muted" id="lblcnt"></span></div>
+  <table class="mt"><tr><th>材質</th>${roles.map(x => `<th>${x}</th>`).join("")}</tr>
+  ${names.map(n => `<tr><th>${esc(n)}<div class="muted" style="font-weight:400">${Object.values(rows[n]).flat().length} 個</div></th>${roles.map(x => `<td><div class="tiles">${(rows[n][x] || []).map(t =>
+     `<div class="tile" data-k="${esc(t.key)}" data-id="${esc(t.id)}" title="${esc(t.key)} ${t.mod} ${t.hex} ${esc(t.munsell)}"><div style="background-image:url('${enc(t.sample)}');${t.night || !t.ok ? "outline:2px dashed #c0392b" : ""}"></div>${t.hex}${t.name && t.name.method && t.name.method.startsWith("人工") ? " <b>人工</b>" : ""}<br>${esc(t.key.replace("IMG_", ""))}</div>`).join("")}</div></td>`).join("")}</tr>`).join("")}</table>`;
+  let labels = {};
+  const cnt = () => document.getElementById("lblcnt").textContent = `已標 ${Object.keys(labels).length} 個 (目標 30–50)；重新整理名稱：跑 clipname5.py 後再產生報告`;
+  fetch("/matlabel").then(x => x.ok ? x.json() : {}).then(j => { labels = j || {}; cnt(); }).catch(() => {});
+  document.querySelectorAll(".tile").forEach(t => t.onclick = ev => {
+    if (!document.getElementById("lbl").checked) { location.hash = "#/b/" + encodeURIComponent(t.dataset.k); return; }
+    document.querySelectorAll(".pick").forEach(p => p.remove());
+    const p = document.createElement("div"); p.className = "pick";
+    p.style.cssText = "position:absolute;z-index:30;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px;display:flex;flex-wrap:wrap;gap:4px;max-width:260px;box-shadow:0 4px 14px rgba(0,0,0,.15)";
+    p.innerHTML = CLASSES.map(c => `<span class="chip ${labels[t.dataset.id] === c ? "on" : ""}" data-c="${c}">${c}</span>`).join("") + `<input placeholder="其他名稱" style="width:100px;font:inherit;font-size:12px"><span class="chip" data-c="">清除</span>`;
+    const r = t.getBoundingClientRect(); p.style.left = (r.left + scrollX) + "px"; p.style.top = (r.bottom + scrollY + 4) + "px";
+    document.body.appendChild(p);
+    const save = name => fetch("/matlabel", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({id: t.dataset.id, name})})
+      .then(x => x.json()).then(() => { if (name) labels[t.dataset.id] = name; else delete labels[t.dataset.id]; cnt(); p.remove(); toast(name ? `已標為「${name}」` : "已清除"); })
+      .catch(() => toast("儲存失敗：請從 http://127.0.0.1:8766/v5/report/ 開啟"));
+    p.querySelectorAll(".chip").forEach(c => c.onclick = e => { e.stopPropagation(); save(c.dataset.c); });
+    p.querySelector("input").onkeydown = e => { if (e.key === "Enter") save(e.target.value.trim()); };
+    ev.stopPropagation();
+  });
+  document.addEventListener("click", e => { if (!e.target.closest(".pick")) document.querySelectorAll(".pick").forEach(p => p.remove()); }, {once: false});
+}
+
+// ------------------------------------------------------------------ statistics page
+function bars(title, values, unit = "", binw = null) {
+  if (!values || !values.length) return `<div class="box"><b>${title}</b><p class="muted">無資料</p></div>`;
+  let bins = {};
+  values.forEach(v => { const k = binw ? (Math.floor(v / binw) * binw).toFixed(binw < 1 ? 1 : 0) : v; bins[k] = (bins[k] || 0) + 1; });
+  const ks = Object.keys(bins).sort((a, b) => +a - +b), mx = Math.max(...Object.values(bins));
+  const bw = Math.max(14, Math.min(48, 340 / ks.length));
+  return `<div class="box"><b>${title}</b> <span class="muted">n = ${values.length}</span>
+    <svg viewBox="0 0 ${ks.length * (bw + 6) + 20} 170" width="100%" height="190">${ks.map((k, i) => {
+      const h = bins[k] / mx * 120;
+      return `<rect x="${10 + i * (bw + 6)}" y="${140 - h}" width="${bw}" height="${h}" fill="#5b8fd1" rx="2"><title>${k}${unit}: ${bins[k]}</title></rect>
+              <text x="${10 + i * (bw + 6) + bw / 2}" y="${135 - h}" font-size="11" text-anchor="middle" fill="#5b616b">${bins[k]}</text>
+              <text x="${10 + i * (bw + 6) + bw / 2}" y="156" font-size="11" text-anchor="middle" fill="#1f2328">${k}</text>`; }).join("")}</svg></div>`;
+}
+function viewStats() {
+  const S = D.head.stats;
+  const roleRows = Object.entries(S.roles).map(([r, m]) => `<tr><th>${r}</th>${["present","unobserved","absent"].map(s => `<td>${m[s] || 0}</td>`).join("")}</tr>`).join("");
+  const pA = S.has_A.length ? (S.has_A.reduce((a, b) => a + b, 0) / S.has_A.length) : null;
+  document.getElementById("app").innerHTML = `<h2>統計</h2>
+  <p class="muted">以「建物」為單位：同一棟的多張照片只算一次，轉角第二面不另計；高度不合理的模組 (自動檢查 A) 不算。共 ${S.n} 棟。</p>
+  <div class="charts">
+    ${bars("總樓層數 (B + M + T)", S.floors, " 層")}
+    ${bars("面寬 (m)", S.width, " m", 2)}
+    ${bars("中層樓高 (m)", S.floor_h, " m", 0.25)}
+    ${bars("重複群組大小 (M1 / M1+M2…)", S.group, "")}
+    <div class="box"><b>一樓 B / 頂部 T 看得到嗎</b><table class="mt" style="margin-top:8px"><tr><th></th><th>清楚</th><th>看不清 / 局部</th><th>看不到</th></tr>${roleRows}</table>
+      <p>有頂加 (A) 的比例：<b>${pA == null ? "—" : pct(pA)}</b> <span class="muted">(n = ${S.has_A.length}，看不到屋頂的不算)</span></p></div>
+  </div>`;
+}
+
+function viewMethod() {
+  document.getElementById("app").innerHTML = `<h2>方法 (v5)</h2><div class="box" style="max-width:980px">
+  <ol>
+   <li><b>不裁切的校正</b>：人工四角框只用來定牆面平面與消失點；校正畫布往上延伸到照片上緣、左右各外擴。建物上緣由「天空 (顏色 + 平滑，連到畫面上緣) + Depth Pro 深度 (離牆面 ±3 m 內、由牆往上連續)」決定，所以女兒牆裝飾、水塔、頂加都在範圍內。只有照片邊界切到建物才算「切到」。</li>
+   <li><b>乾淨立面</b>：拿掉招牌、立體字、鐵窗、冷氣、管線、雨遮、欄杆、捲箱、樹、車、人、電線桿、電線、路標，以及「在牆前 > 40 cm 但不是結構」的東西。補洞順序：同型樓層同位置 → 同層其他開間 → 補洞模型。目前本機沒有 LaMa，第三步暫用 OpenCV，報告上以「模型」比例標出；模型補 > 30 % 的模組不進色票。</li>
+   <li><b>深度為準</b>：整棟一個牆面基準 (平面 + 垂直方向的緩彎)，每個樓層只允許 ±15 cm 的整體偏移；鐵窗、欄杆取它們後面的深度；同型樓層疊加取中位數後分成 D−1 / D0 / D+1 / D+2 / D+3。層級圖的連通區塊就是 3D 的凸凹，SAM 只給名字。</li>
+   <li><b>檢查</b>：模組高度範圍 (B 2.4–6、M 2.5–4.5、T 0.3–2、A 1.8–4.5 m)，頂部包整層，比例尺線索 (地平線 / 門高 / 磁磚週期)，Munsell，暗部色，同棟去重，夜拍。</li>
+   <li><b>轉角</b>：三個證據任兩個成立：(1) 另一面的水平線在校正圖中是斜的、(2) 深度在折線後往後退 (直角 / 斜切 / 圓弧由退的形狀分)、(3) 樓板線跨折線連續。轉角第二面直接用主面的樓板線與角色。</li>
+   <li><b>3D</b>：Geometry Nodes 以最清楚的樓層為單元堆疊；附屬物不重建；斜切 / 圓弧轉角加一個轉角模組；匯出 glTF 給上方 3D 檢視。</li>
+  </ol>
+  <p class="muted">分數：「3D 與深度層級一致」= GN 模型每 5 cm 的深度落在與層級圖相同層級的比例 (門檻 80 %)；「≥ 30 cm 結構」= 層級圖中 ≥ 30 cm 的陽台、雨庇、退縮有多少在 3D 中出現 (門檻全部)。</p></div>`;
+}
+
+function route() {
+  const h = decodeURIComponent(location.hash || "#/");
+  document.querySelectorAll("header nav a").forEach(a => a.classList.toggle("on",
+    (h === "#/" || h.startsWith("#/b/")) ? a.dataset.t === "idx" : h.startsWith("#/" + {mat:"materials", sta:"stats", met:"method"}[a.dataset.t])));
+  window.scrollTo(0, 0);
+  if (h.startsWith("#/b/")) viewBuilding(h.slice(4));
+  else if (h === "#/materials") viewMaterials();
+  else if (h === "#/stats") viewStats();
+  else if (h === "#/method") viewMethod();
+  else viewIndex();
+}
+fetch("data.json?" + Date.now()).then(x => x.json()).then(j => {
+  D = j; ITEMS = j.items; ITEMS.forEach(r => BYKEY[r.key] = r);
+  document.getElementById("meta").textContent = `${j.head.version} · 產生於 ${j.head.generated} · ${j.head.n} 個立面`;
+  window.addEventListener("hashchange", route); route();
+}).catch(e => document.getElementById("app").innerHTML = `<p>讀不到 data.json：${esc(e)}</p>`);
+</script>
+</body>
+</html>

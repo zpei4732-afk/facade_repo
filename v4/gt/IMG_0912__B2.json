@@ -1,0 +1,72 @@
+{
+ "key": "IMG_0912/B2",
+ "image_size": [
+  1513,
+  2387
+ ],
+ "floor_lines": [
+  641,
+  1523,
+  2359
+ ],
+ "party_walls": [],
+ "openings": [
+  {
+   "x": 226,
+   "y": 43,
+   "w": 226,
+   "h": 266,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 804,
+   "y": 43,
+   "w": 231,
+   "h": 264,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 1264,
+   "y": 48,
+   "w": 221,
+   "h": 259,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 498,
+   "y": 779,
+   "w": 1013,
+   "h": 148,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 985,
+   "y": 1578,
+   "w": 525,
+   "h": 558,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 367,
+   "y": 1839,
+   "w": 146,
+   "h": 151,
+   "type": "window",
+   "grille": false
+  }
+ ],
+ "states": {
+  "B": "present",
+  "T": "present",
+  "A": "present"
+ },
+ "bays": 1,
+ "group": "M1,M2",
+ "notes": "",
+ "labeled_at": "2026-11-30T16:01:44.749Z"
+}

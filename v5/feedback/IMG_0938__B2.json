@@ -1,0 +1,21 @@
+{
+ "modules": {
+  "M1": {
+   "verdict": "wrong",
+   "note": "馬賽克磚\n另外白色也是馬賽克磚沒抓到"
+  },
+  "M2": {
+   "verdict": "wrong",
+   "note": "沒有M2，都是M1"
+  },
+  "M3": {
+   "verdict": "wrong",
+   "note": "沒有M3，都是M1"
+  },
+  "M4": {
+   "verdict": "wrong",
+   "note": "1.女兒牆和後方建築物抓到一起判斷錯誤\n\n2.也是馬賽克磚"
+  }
+ },
+ "saved": "2026-12-01T03:51:38.293Z"
+}

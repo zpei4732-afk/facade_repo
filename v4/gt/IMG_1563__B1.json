@@ -1,0 +1,137 @@
+{
+ "key": "IMG_1563/B1",
+ "image_size": [
+  858,
+  2323
+ ],
+ "floor_lines": [
+  391,
+  893,
+  1374,
+  1817
+ ],
+ "party_walls": [],
+ "openings": [
+  {
+   "x": 413,
+   "y": 1504,
+   "w": 132,
+   "h": 215,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 389,
+   "y": 533,
+   "w": 71,
+   "h": 191,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 499,
+   "y": 575,
+   "w": 54,
+   "h": 183,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 699,
+   "y": 648,
+   "w": 54,
+   "h": 179,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 396,
+   "y": 1012,
+   "w": 78,
+   "h": 166,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 521,
+   "y": 1039,
+   "w": 59,
+   "h": 169,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 230,
+   "y": 985,
+   "w": 110,
+   "h": 240,
+   "type": "window",
+   "grille": false
+  },
+  {
+   "x": 697,
+   "y": 1682,
+   "w": 76,
+   "h": 103,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 2,
+   "y": 132,
+   "w": 78,
+   "h": 122,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 516,
+   "y": 156,
+   "w": 68,
+   "h": 220,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 24,
+   "y": 589,
+   "w": 112,
+   "h": 245,
+   "type": "door",
+   "grille": true
+  },
+  {
+   "x": 56,
+   "y": 1051,
+   "w": 127,
+   "h": 254,
+   "type": "door",
+   "grille": true
+  },
+  {
+   "x": 506,
+   "y": 1920,
+   "w": 90,
+   "h": 240,
+   "type": "window",
+   "grille": true
+  },
+  {
+   "x": 418,
+   "y": 1981,
+   "w": 78,
+   "h": 328,
+   "type": "door",
+   "grille": true
+  }
+ ],
+ "states": {
+  "B": "present",
+  "T": "present",
+  "A": "present"
+ },
+ "bays": 1,
+ "group": "M1,M2*2",
+ "notes": "",
+ "labeled_at": "2026-11-30T16:06:51.742Z"
+}

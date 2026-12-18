@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>v4 check</title>
+<style>body{margin:0;font:12px sans-serif;background:#fff}.row{display:flex;gap:6px;align-items:flex-start;padding:4px;border-bottom:1px solid #ccc}
+img{height:var(--h,460px);border:1px solid #ddd;background:#fff}</style></head>
+<body><div id="r"></div>
+<script>
+const q=new URLSearchParams(location.search);
+const bs=(q.get('b')||'IMG_0688/B1,IMG_0912/B2,IMG_0815/B1,IMG_0815/B1s,IMG_0938/B1,IMG_0944/B1').split(',');
+document.body.style.setProperty('--h',(q.get('h')||460)+'px');
+const files=(q.get('f')||'qa.jpg,elevation.svg,side.svg,gn_front.png').split(',');
+document.getElementById('r').innerHTML=bs.map(b=>`<div class="row"><b style="writing-mode:vertical-rl">${b}</b>`+files.map(f=>{
+  const p=f.startsWith('v2:')?`../v2/out/${b}/${f.slice(3)}`:`out/${b}/${f}`;
+  return `<img src="${p}?t=${Date.now()}" onerror="this.style.display='none'">`}).join('')+'</div>').join('');
+</script></body></html>

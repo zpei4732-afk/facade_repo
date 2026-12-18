@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>立面 GT 標註</title>
+<style>
+:root{--bg:#f6f6f4;--panel:#fff;--ink:#222;--quiet:#666;--line:#ddd;--acc:#1f6feb}
+*{box-sizing:border-box}body{margin:0;font:13px/1.45 "Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);display:flex;height:100vh}
+#side{width:300px;flex:none;background:var(--panel);border-right:1px solid var(--line);padding:12px;overflow:auto}
+#main{flex:1;overflow:auto;position:relative}canvas{display:block;cursor:crosshair}
+h1{font-size:15px;margin:0 0 8px}h2{font-size:13px;margin:14px 0 6px;color:var(--quiet)}
+label{display:block;margin:3px 0}select,input[type=text],input[type=number],textarea{width:100%;padding:4px;border:1px solid var(--line);border-radius:4px;font:inherit}
+.tools label{display:inline-block;margin-right:10px}button{padding:6px 10px;border:1px solid var(--line);border-radius:4px;background:#fff;cursor:pointer;font:inherit}
+button.primary{background:var(--acc);color:#fff;border-color:var(--acc)}#status{margin-top:8px;color:var(--quiet);min-height:2em}
+.help{color:var(--quiet);font-size:12px}kbd{border:1px solid #bbb;border-radius:3px;padding:0 3px;font-size:11px}
+.row{display:flex;gap:6px}.row>*{flex:1}
+</style></head><body>
+<div id="side">
+<h1>立面 GT 標註</h1>
+<select id="bsel"></select>
+<div class="row" style="margin-top:6px"><button id="prev">← 上一棟</button><button id="next">下一棟 →</button></div>
+<h2>工具</h2>
+<div class="tools">
+<label><input type="radio" name="tool" value="floor" checked> 樓板線 <kbd>F</kbd></label>
+<label><input type="radio" name="tool" value="wall"> 分戶線 <kbd>P</kbd></label>
+<label><input type="radio" name="tool" value="open"> 開口框 <kbd>O</kbd></label>
+<label><input type="radio" name="tool" value="del"> 刪除 <kbd>D</kbd></label>
+</div>
+<label>開口類型 <select id="otype"><option>window</option><option>door</option><option>storefront</option><option>shutter</option><option>slot</option><option>recess</option></select></label>
+<label>開口形狀 <kbd>1</kbd>–<kbd>4</kbd> <select id="oshape"><option value="rect">方形 (拖曳)</option><option value="arch">拱形 (拖曳外框，含拱頂)</option><option value="circle">圓 / 橢圓 (拖曳外框)</option><option value="poly">多邊形 (逐點點擊，Enter 或雙擊收尾，Esc 取消)</option></select></label>
+<label><input type="checkbox" id="grille"> 這個開口有鐵窗</label>
+<h2>可見性 (每段)</h2>
+<div class="help">present 清楚看到 · unobserved 看不清 / 只有局部 · absent 完全看不到</div>
+<div class="row"><label>B 底層<select id="sB"><option>present</option><option>absent</option><option>unobserved</option></select></label>
+<label>T 頂部<select id="sT"><option>present</option><option>absent</option><option>unobserved</option></select></label>
+<label>A 頂加<select id="sA"><option>absent</option><option>present</option><option>unobserved</option></select></label></div>
+<label>左右重複單元數 (選填)<input type="number" id="bays" min="1" max="12" placeholder="不確定就空白"></label>
+<div class="help">同一層裡，左右並排、長得一模一樣的單元有幾組。例：每層 3 個相同拱窗並排 = 3；每層左窗右陽台、不重複 = 1。</div>
+<label>中層型別序列 (由下而上，例：M1,M1,M1 或 M1,M2,M1,M2)<input type="text" id="group" placeholder="M1,M1,M1"></label>
+<label>備註<textarea id="notes" rows="2"></textarea></label>
+<div class="row" style="margin-top:8px"><button class="primary" id="save">儲存 (Ctrl+S)</button><button id="undo">復原 (Ctrl+Z)</button></div>
+<div id="status"></div>
+<h2>怎麼標</h2>
+<div class="help">
+<b>樓板線</b>：點一下畫一條水平線。每一層的下緣都要畫，包含看得到的地面線與屋頂線 / 女兒牆頂。<br>
+<b>分戶線</b>：點一下畫一條垂直線，標兩棟之間的分界 (框內只有一棟就不用畫)。<br>
+<b>開口</b>：畫窗、門、店面、鐵捲門的「牆上的洞」，不是鐵窗外框。被鐵窗、冷氣擋住的部分照常補完整。先選形狀：拱窗選拱形並把外框拉到拱頂；圓窗選圓形；其他形狀用多邊形逐點點。<br>
+<b>可見性</b>：照片沒拍到就選 unobserved，有拍到但沒有就選 absent。<br>
+每棟約 10 分鐘。存檔會寫到 v4/gt/。
+</div>
+</div>
+<div id="main"><canvas id="cv"></canvas></div>
+<script>
+const LIST = ["IMG_0688/B1","IMG_0912/B2","IMG_0815/B1","IMG_0815/B1s","IMG_0938/B1","IMG_0944/B1",
+              "IMG_0255/B1","IMG_0609/B1","IMG_0816/B1","IMG_0730/B1","IMG_0951/B1","IMG_1563/B1","IMG_0859/B1"];
+const $ = id => document.getElementById(id);
+const cv = $("cv"), cx = cv.getContext("2d");
+let img = new Image(), S = 1, cur = null, st = null, hist = [], drag = null;
+LIST.forEach(k => { const o = document.createElement("option"); o.value = o.textContent = k; $("bsel").appendChild(o); });
+function blank(k){ return {key:k, image_size:[0,0], floor_lines:[], party_walls:[], openings:[], states:{B:"present",T:"present",A:"absent"}, bays:null, bays_set:false, group:"", notes:""}; }
+let poly = null;   // polygon in progress: [[x,y],...]
+function shapePath(o){
+  const x=o.x*S, y=o.y*S, w=o.w*S, h=o.h*S;
+  cx.beginPath();
+  if (o.shape === "arch"){ const r=w/2; cx.moveTo(x,y+h); cx.lineTo(x,y+r); cx.arc(x+r,y+r,r,Math.PI,0); cx.lineTo(x+w,y+h); cx.closePath(); }
+  else if (o.shape === "circle"){ cx.ellipse(x+w/2,y+h/2,w/2,h/2,0,0,2*Math.PI); }
+  else if (o.shape === "poly" && o.pts){ o.pts.forEach((p,i)=> i? cx.lineTo(p[0]*S,p[1]*S) : cx.moveTo(p[0]*S,p[1]*S)); cx.closePath(); }
+  else cx.rect(x,y,w,h);
+}
+function finishPoly(){
+  if (poly && poly.length >= 3){ push();
+    const xs=poly.map(p=>p[0]), ys=poly.map(p=>p[1]), x=Math.min(...xs), y=Math.min(...ys);
+    st.openings.push({x:Math.round(x), y:Math.round(y), w:Math.round(Math.max(...xs)-x), h:Math.round(Math.max(...ys)-y),
+      shape:"poly", pts:poly.map(p=>[Math.round(p[0]),Math.round(p[1])]), type:$("otype").value, grille:$("grille").checked}); }
+  poly = null; draw();
+}
+function tool(){ return document.querySelector("input[name=tool]:checked").value; }
+function push(){ hist.push(JSON.stringify(st)); if (hist.length > 100) hist.shift(); }
+async function load(k){
+  cur = k; hist = [];
+  let saved = null;
+  try { saved = await (await fetch("/gt?key=" + encodeURIComponent(k))).json(); } catch(e) {}
+  st = saved || blank(k);
+  $("sB").value = st.states.B; $("sT").value = st.states.T; $("sA").value = st.states.A;
+  $("bays").value = st.bays_set ? st.bays : ""; $("group").value = st.group; $("notes").value = st.notes; poly = null;
+  img = new Image();
+  img.onload = () => { st.image_size = [img.naturalWidth, img.naturalHeight]; fit(); draw(); };
+  img.src = "../v2/out/" + k.split("/").map(encodeURIComponent).join("/") + "/rect.jpg";
+  $("status").textContent = saved ? "已載入先前的標註" : "新標註";
+}
+function fit(){ const h = window.innerHeight - 4; S = h / img.naturalHeight; cv.width = Math.round(img.naturalWidth * S); cv.height = h; }
+function draw(){
+  cx.clearRect(0,0,cv.width,cv.height); cx.drawImage(img,0,0,cv.width,cv.height);
+  cx.lineWidth = 2; cx.font = "12px sans-serif";
+  st.floor_lines.forEach(y => { cx.strokeStyle = "#e5322d"; cx.beginPath(); cx.moveTo(0,y*S); cx.lineTo(cv.width,y*S); cx.stroke(); });
+  st.party_walls.forEach(x => { cx.strokeStyle = "#d21fd2"; cx.beginPath(); cx.moveTo(x*S,0); cx.lineTo(x*S,cv.height); cx.stroke(); });
+  st.openings.forEach(o => { cx.strokeStyle = o.grille ? "#ffb000" : "#00d5ff"; shapePath(o); cx.stroke();
+    const t = o.type + (o.shape && o.shape !== "rect" ? " · " + o.shape : "");
+    cx.fillStyle = "rgba(0,0,0,.6)"; cx.fillRect(o.x*S, o.y*S-14, cx.measureText(t).width+6, 14); cx.fillStyle = "#fff"; cx.fillText(t, o.x*S+3, o.y*S-3); });
+  if (drag && drag.w !== undefined){ cx.strokeStyle = "#fff"; cx.setLineDash([4,3]); shapePath({...drag, shape:$("oshape").value}); cx.stroke(); cx.setLineDash([]); }
+  if (poly){ cx.strokeStyle = "#fff"; cx.setLineDash([4,3]); cx.beginPath(); poly.forEach((p,i)=> i? cx.lineTo(p[0]*S,p[1]*S) : cx.moveTo(p[0]*S,p[1]*S)); cx.stroke(); cx.setLineDash([]);
+    poly.forEach(p => { cx.fillStyle = "#fff"; cx.fillRect(p[0]*S-2,p[1]*S-2,4,4); }); }
+}
+function pos(e){ const r = cv.getBoundingClientRect(); return [(e.clientX - r.left)/S, (e.clientY - r.top)/S]; }
+cv.addEventListener("mousedown", e => {
+  const [x,y] = pos(e), t = tool();
+  if (t === "floor"){ push(); st.floor_lines.push(Math.round(y)); st.floor_lines.sort((a,b)=>a-b); draw(); }
+  else if (t === "wall"){ push(); st.party_walls.push(Math.round(x)); st.party_walls.sort((a,b)=>a-b); draw(); }
+  else if (t === "open"){
+    if ($("oshape").value === "poly"){ if (e.detail >= 2){ finishPoly(); return; } (poly = poly || []).push([x,y]); draw(); }
+    else drag = {x0:x, y0:y};
+  }
+  else if (t === "del"){
+    push(); const tol = 8/S;
+    let i = st.openings.findIndex(o => x>=o.x && x<=o.x+o.w && y>=o.y && y<=o.y+o.h);
+    if (i >= 0) st.openings.splice(i,1);
+    else if ((i = st.floor_lines.findIndex(v => Math.abs(v-y) < tol)) >= 0) st.floor_lines.splice(i,1);
+    else if ((i = st.party_walls.findIndex(v => Math.abs(v-x) < tol)) >= 0) st.party_walls.splice(i,1);
+    else hist.pop();
+    draw();
+  }
+});
+cv.addEventListener("mousemove", e => { if (!drag) return; const [x,y] = pos(e);
+  drag.x = Math.min(drag.x0,x); drag.y = Math.min(drag.y0,y); drag.w = Math.abs(x-drag.x0); drag.h = Math.abs(y-drag.y0); draw(); });
+window.addEventListener("mouseup", () => { if (!drag) return;
+  if (drag.w > 4 && drag.h > 4){ push(); st.openings.push({x:Math.round(drag.x), y:Math.round(drag.y), w:Math.round(drag.w), h:Math.round(drag.h), shape:$("oshape").value, type:$("otype").value, grille:$("grille").checked}); }
+  drag = null; draw(); });
+async function save(){
+  st.states = {B:$("sB").value, T:$("sT").value, A:$("sA").value};
+  st.bays_set = $("bays").value.trim() !== ""; st.bays = st.bays_set ? (+$("bays").value || 1) : null;
+  st.group = $("group").value.trim(); st.notes = $("notes").value; st.labeled_at = new Date().toISOString();
+  try { const r = await fetch("/save?key=" + encodeURIComponent(cur), {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(st)});
+    $("status").textContent = r.ok ? "已儲存 " + cur : "儲存失敗 (" + r.status + ")：請確認 gt_server.py 在執行"; }
+  catch(e){ $("status").textContent = "儲存失敗：請用 gt_server.py 開這一頁"; }
+}
+function undo(){ if (hist.length){ st = JSON.parse(hist.pop()); draw(); } }
+$("save").onclick = save; $("undo").onclick = undo;
+$("bsel").onchange = () => load($("bsel").value);
+$("prev").onclick = () => { const i = LIST.indexOf(cur); if (i > 0){ $("bsel").value = LIST[i-1]; load(LIST[i-1]); } };
+$("next").onclick = () => { const i = LIST.indexOf(cur); if (i < LIST.length-1){ $("bsel").value = LIST[i+1]; load(LIST[i+1]); } };
+window.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+  if (e.ctrlKey && e.key.toLowerCase() === "s"){ e.preventDefault(); save(); return; }
+  if (e.ctrlKey && e.key.toLowerCase() === "z"){ e.preventDefault(); undo(); return; }
+  if (e.key === "Enter" && poly){ finishPoly(); return; }
+  if (e.key === "Escape" && poly){ poly = null; draw(); return; }
+  if (["1","2","3","4"].includes(e.key)){ $("oshape").value = ["rect","arch","circle","poly"][+e.key-1]; return; }
+  const m = {f:"floor", p:"wall", o:"open", d:"del"}[e.key.toLowerCase()];
+  if (m) document.querySelector(`input[name=tool][value=${m}]`).checked = true;
+});
+window.addEventListener("resize", () => { if (img.naturalWidth){ fit(); draw(); } });
+load(LIST[0]);
+</script></body></html>
