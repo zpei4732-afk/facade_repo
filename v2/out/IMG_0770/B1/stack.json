@@ -1,0 +1,60 @@
+{
+ "photo": "IMG_0770",
+ "id": "B1",
+ "size": [
+  1545,
+  2309
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1880,
+  1190,
+  560
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1880,
+   "y1": 2309
+  },
+  {
+   "role": "typical",
+   "y0": 1190,
+   "y1": 1880
+  },
+  {
+   "role": "typical",
+   "y0": 560,
+   "y1": 1190
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 560
+  }
+ ],
+ "typical_idx": [
+  1,
+  2
+ ],
+ "typical_repeat": 2,
+ "px_per_m": 220.0,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   127,
+   522
+  ],
+  [
+   625,
+   1096
+  ],
+  [
+   1275,
+   1793
+  ]
+ ],
+ "same_as": null
+}

@@ -1,0 +1,466 @@
+{
+ "photo": "IMG_0870",
+ "id": "B1",
+ "units": "m",
+ "facade_width": 1.922,
+ "px_per_m": 466.67,
+ "scale_source": "assumed floor height",
+ "stack": [
+  {
+   "role": "base",
+   "repeat": 1,
+   "height": 1.384,
+   "src_px": [
+    [
+     1700,
+     2346
+    ]
+   ],
+   "elements": [
+    {
+     "cls": "window",
+     "score": 0.904,
+     "shape": "rect",
+     "x": 0.879,
+     "y": 0.362,
+     "w": 0.621,
+     "h": 0.497,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -1.72,
+      "noise_m": 1.465,
+      "significant": false
+     },
+     "depth": -0.12,
+     "depth_src": "prior",
+     "depth_prior": -0.12
+    },
+    {
+     "cls": "window",
+     "score": 0.538,
+     "shape": "rect",
+     "x": 1.5,
+     "y": 0.643,
+     "w": 0.403,
+     "h": 0.451,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -2.001,
+      "noise_m": 0.979,
+      "significant": false
+     },
+     "depth": -0.12,
+     "depth_src": "prior",
+     "depth_prior": -0.12
+    },
+    {
+     "cls": "ledge",
+     "score": 0.766,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 1.094,
+     "w": 1.903,
+     "h": 0.291,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.21,
+      "noise_m": 0.647,
+      "significant": false
+     },
+     "depth": 0.15,
+     "depth_src": "prior",
+     "depth_prior": 0.15
+    },
+    {
+     "cls": "awning",
+     "score": 0.937,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 1.094,
+     "w": 1.903,
+     "h": 0.291,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.208,
+      "noise_m": 0.645,
+      "significant": false
+     },
+     "depth": 0.9,
+     "depth_src": "prior",
+     "depth_prior": 0.9
+    },
+    {
+     "cls": "shutter_box",
+     "score": 0.608,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 1.094,
+     "w": 1.903,
+     "h": 0.291,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.21,
+      "noise_m": 0.647,
+      "significant": false
+     },
+     "depth": 0.1,
+     "depth_src": "prior",
+     "depth_prior": 0.1
+    }
+   ],
+   "texture": "module_0.jpg"
+  },
+  {
+   "role": "middle",
+   "repeat": 1,
+   "height": 3.0,
+   "src_px": [
+    [
+     300,
+     1700
+    ]
+   ],
+   "elements": [
+    {
+     "cls": "window",
+     "score": 0.792,
+     "shape": "rect",
+     "x": 1.627,
+     "y": 2.012,
+     "w": 0.295,
+     "h": 0.73,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -0.601,
+      "noise_m": 0.122,
+      "significant": true
+     },
+     "depth": -0.601,
+     "depth_src": "DepthPro",
+     "depth_prior": -0.12
+    },
+    {
+     "cls": "window",
+     "score": 0.792,
+     "shape": "rect",
+     "x": 0.475,
+     "y": 2.012,
+     "w": 0.339,
+     "h": 0.269,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -0.073,
+      "noise_m": 0.463,
+      "significant": false
+     },
+     "depth": -0.12,
+     "depth_src": "prior",
+     "depth_prior": -0.12
+    },
+    {
+     "cls": "slot",
+     "score": 0.932,
+     "shape": "rect",
+     "x": 0.123,
+     "y": 2.012,
+     "w": 0.806,
+     "h": 0.269,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -0.672,
+      "noise_m": 0.834,
+      "significant": false
+     },
+     "depth": -0.15,
+     "depth_src": "prior",
+     "depth_prior": -0.15
+    },
+    {
+     "cls": "block",
+     "score": 0.728,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 2.012,
+     "w": 0.123,
+     "h": 0.382,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -0.09,
+      "noise_m": 0.649,
+      "significant": false
+     },
+     "depth": 0.05,
+     "depth_src": "prior",
+     "depth_prior": 0.05
+    },
+    {
+     "cls": "block",
+     "score": 0.728,
+     "shape": "rect",
+     "x": 1.346,
+     "y": 0.399,
+     "w": 0.281,
+     "h": 0.079,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -0.033,
+      "noise_m": 0.153,
+      "significant": false
+     },
+     "depth": 0.05,
+     "depth_src": "prior",
+     "depth_prior": 0.05
+    },
+    {
+     "cls": "pilaster",
+     "score": 0.774,
+     "shape": "rect",
+     "x": 0.929,
+     "y": 2.012,
+     "w": 0.698,
+     "h": 0.988,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -0.593,
+      "noise_m": 0.337,
+      "significant": false
+     },
+     "depth": 0.08,
+     "depth_src": "prior",
+     "depth_prior": 0.08
+    },
+    {
+     "cls": "ledge",
+     "score": 0.878,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 2.742,
+     "w": 0.929,
+     "h": 0.118,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.098,
+      "noise_m": 0.685,
+      "significant": false
+     },
+     "depth": 0.15,
+     "depth_src": "prior",
+     "depth_prior": 0.15
+    },
+    {
+     "cls": "planter",
+     "score": 0.63,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 1.721,
+     "w": 1.922,
+     "h": 0.291,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.083,
+      "noise_m": 0.534,
+      "significant": false
+     },
+     "depth": 0.4,
+     "depth_src": "prior",
+     "depth_prior": 0.4
+    },
+    {
+     "cls": "awning",
+     "score": 0.717,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 2.561,
+     "w": 0.929,
+     "h": 0.299,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": -0.029,
+      "noise_m": 0.884,
+      "significant": false
+     },
+     "depth": 0.9,
+     "depth_src": "prior",
+     "depth_prior": 0.9
+    },
+    {
+     "cls": "ac",
+     "score": 0.942,
+     "shape": "rect",
+     "x": 0.123,
+     "y": 2.281,
+     "w": 0.352,
+     "h": 0.28,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.031,
+      "noise_m": 0.577,
+      "significant": false
+     },
+     "depth": 0.45,
+     "depth_src": "prior",
+     "depth_prior": 0.45
+    }
+   ],
+   "texture": "module_1.jpg"
+  },
+  {
+   "role": "top",
+   "repeat": 1,
+   "height": 0.643,
+   "src_px": [
+    [
+     0,
+     300
+    ]
+   ],
+   "elements": [
+    {
+     "cls": "slot",
+     "score": 0.745,
+     "shape": "rect",
+     "x": 0.208,
+     "y": 0.378,
+     "w": 0.452,
+     "h": 0.228,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.001,
+      "noise_m": 0.796,
+      "significant": false
+     },
+     "depth": -0.15,
+     "depth_src": "prior",
+     "depth_prior": -0.15
+    },
+    {
+     "cls": "block",
+     "score": 0.623,
+     "shape": "rect",
+     "x": 1.646,
+     "y": 0.0,
+     "w": 0.244,
+     "h": 0.378,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.112,
+      "noise_m": 0.246,
+      "significant": false
+     },
+     "depth": 0.05,
+     "depth_src": "prior",
+     "depth_prior": 0.05
+    },
+    {
+     "cls": "balcony_wall",
+     "score": 0.893,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.907,
+     "h": 0.378,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.42,
+      "noise_m": 0.911,
+      "significant": false
+     },
+     "depth": 0.9,
+     "depth_src": "prior",
+     "depth_prior": 0.9
+    },
+    {
+     "cls": "planter",
+     "score": 0.547,
+     "shape": "rect",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 0.907,
+     "h": 0.378,
+     "r": 0.0,
+     "depth_meas": {
+      "offset_m": 0.42,
+      "noise_m": 0.911,
+      "significant": false
+     },
+     "depth": 0.4,
+     "depth_src": "prior",
+     "depth_prior": 0.4
+    }
+   ],
+   "texture": "module_2.jpg"
+  }
+ ],
+ "roof_add": null,
+ "signs": [
+  {
+   "cls": "sign",
+   "score": 0.958,
+   "x": 0.152,
+   "y_top": 3.883,
+   "w": 1.442,
+   "h": 0.298,
+   "pos": "底"
+  },
+  {
+   "cls": "sign",
+   "score": 0.954,
+   "x": 0.0,
+   "y_top": 2.499,
+   "w": 1.911,
+   "h": 1.097,
+   "pos": "中"
+  },
+  {
+   "cls": "sign",
+   "score": 0.916,
+   "x": 0.0,
+   "y_top": 1.644,
+   "w": 1.905,
+   "h": 0.279,
+   "pos": "中"
+  },
+  {
+   "cls": "sign",
+   "score": 0.696,
+   "x": 0.617,
+   "y_top": 4.204,
+   "w": 0.223,
+   "h": 0.356,
+   "pos": "底"
+  },
+  {
+   "cls": "letters",
+   "score": 0.567,
+   "x": 0.804,
+   "y_top": 2.006,
+   "w": 0.289,
+   "h": 0.304,
+   "pos": "中"
+  },
+  {
+   "cls": "letters",
+   "score": 0.524,
+   "x": 0.036,
+   "y_top": 2.006,
+   "w": 1.725,
+   "h": 0.311,
+   "pos": "中"
+  },
+  {
+   "cls": "letters",
+   "score": 0.519,
+   "x": 1.097,
+   "y_top": 2.023,
+   "w": 0.302,
+   "h": 0.279,
+   "pos": "中"
+  }
+ ],
+ "x_units": 1,
+ "same_as": null,
+ "corner": null,
+ "side_faces": [],
+ "photo_height_m": 5.027,
+ "gn_hint": "base -> [lower] -> typical x repeat -> [upper] -> top ; roof_add optional (setback); fence separate"
+}

@@ -1,0 +1,48 @@
+{
+ "photo": "IMG_1401",
+ "id": "B1",
+ "size": [
+  995,
+  2327
+ ],
+ "method": "bands +depth-snap",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  2133,
+  66
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 2133,
+   "y1": 2327
+  },
+  {
+   "role": "typical",
+   "y0": 66,
+   "y1": 2133
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 66
+  }
+ ],
+ "typical_idx": [
+  1
+ ],
+ "typical_repeat": 1,
+ "px_per_m": 689.0,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   352,
+   1802
+  ],
+  [
+   2162,
+   2291
+  ]
+ ]
+}

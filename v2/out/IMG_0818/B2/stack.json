@@ -1,0 +1,48 @@
+{
+ "photo": "IMG_0818",
+ "id": "B2",
+ "size": [
+  2126,
+  2328
+ ],
+ "method": "bands",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  394,
+  86
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 394,
+   "y1": 2328
+  },
+  {
+   "role": "typical",
+   "y0": 86,
+   "y1": 394
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 86
+  }
+ ],
+ "typical_idx": [
+  1
+ ],
+ "typical_repeat": 1,
+ "px_per_m": 102.67,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   246,
+   346
+  ],
+  [
+   449,
+   2130
+  ]
+ ]
+}

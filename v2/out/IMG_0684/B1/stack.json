@@ -1,0 +1,50 @@
+{
+ "photo": "IMG_0684",
+ "id": "B1",
+ "size": [
+  1982,
+  1802
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  905,
+  120
+ ],
+ "modules": [
+  {
+   "role": "typical",
+   "y0": 905,
+   "y1": 1802
+  },
+  {
+   "role": "typical",
+   "y0": 120,
+   "y1": 905
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 120
+  }
+ ],
+ "typical_idx": [
+  0,
+  1
+ ],
+ "typical_repeat": 2,
+ "px_per_m": 280.33,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   278,
+   690
+  ],
+  [
+   1089,
+   1209
+  ]
+ ],
+ "same_as": null
+}

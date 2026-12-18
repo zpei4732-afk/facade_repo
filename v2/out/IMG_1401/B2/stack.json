@@ -1,0 +1,41 @@
+{
+ "photo": "IMG_1401",
+ "id": "B2",
+ "size": [
+  821,
+  2400
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1320
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1320,
+   "y1": 2400
+  },
+  {
+   "role": "middle",
+   "y0": 0,
+   "y1": 1320
+  }
+ ],
+ "typical_idx": [],
+ "typical_repeat": 0,
+ "px_per_m": 440.0,
+ "scale_source": "assumed floor height",
+ "bands": [
+  [
+   68,
+   1311
+  ],
+  [
+   1670,
+   2216
+  ]
+ ],
+ "same_as": null
+}

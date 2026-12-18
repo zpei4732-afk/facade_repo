@@ -1,0 +1,3208 @@
+{
+ "photo": "IMG_0618",
+ "id": "B1",
+ "modules": [
+  {
+   "role": "base",
+   "wall_share": 0.261,
+   "materials": [
+    {
+     "mean": {
+      "hex": "#4c4e4a",
+      "lab": [
+       32.8,
+       -1.7,
+       1.9
+      ],
+      "chroma": 2.5,
+      "munsell": "5.9GY 3.2/0.4"
+     },
+     "share": 1.0,
+     "palette": [
+      {
+       "hex": "#333531",
+       "lab": [
+        21.7,
+        -1.7,
+        1.7
+       ],
+       "chroma": 2.5,
+       "munsell": "5.7GY 2.2/0.6",
+       "share": 0.531
+      },
+      {
+       "hex": "#575955",
+       "lab": [
+        37.5,
+        -1.5,
+        1.9
+       ],
+       "chroma": 2.4,
+       "munsell": "6.0GY 3.7/0.4",
+       "share": 0.271
+      },
+      {
+       "hex": "#858883",
+       "lab": [
+        56.4,
+        -1.8,
+        2.1
+       ],
+       "chroma": 2.8,
+       "munsell": "7.3GY 5.5/0.4",
+       "share": 0.197
+      }
+     ],
+     "body_joint": [
+      {
+       "hex": "#313530",
+       "lab": [
+        21.7,
+        -3.3,
+        2.7
+       ],
+       "chroma": 4.2,
+       "munsell": "7.9GY 2.1/0.8",
+       "share": 0.673
+      },
+      {
+       "hex": "#666a65",
+       "lab": [
+        44.4,
+        -2.8,
+        2.2
+       ],
+       "chroma": 3.5,
+       "munsell": "8.7GY 4.3/0.5",
+       "share": 0.327
+      }
+     ],
+     "texture_sigmaL": 14.3,
+     "period_mm": [
+      null,
+      null
+     ],
+     "swatch": "mat_base_0.png",
+     "shadow_merged": true,
+     "shadow_share": 0.683
+    }
+   ]
+  },
+  {
+   "role": "middle",
+   "wall_share": 0.166,
+   "materials": [
+    {
+     "mean": {
+      "hex": "#80847f",
+      "lab": [
+       54.8,
+       -3.0,
+       2.6
+      ],
+      "chroma": 3.9,
+      "munsell": "9.0GY 5.4/0.5"
+     },
+     "share": 1.0,
+     "palette": [
+      {
+       "hex": "#b0b8ad",
+       "lab": [
+        73.9,
+        -5.1,
+        4.8
+       ],
+       "chroma": 6.9,
+       "munsell": "8.7GY 7.3/0.9",
+       "share": 0.439
+      },
+      {
+       "hex": "#747673",
+       "lab": [
+        49.4,
+        -1.7,
+        1.5
+       ],
+       "chroma": 2.3,
+       "munsell": "7.7GY 4.8/0.3",
+       "share": 0.305
+      },
+      {
+       "hex": "#414242",
+       "lab": [
+        27.9,
+        -0.8,
+        0.1
+       ],
+       "chroma": 0.8,
+       "munsell": "6.3BG 2.8/0.1",
+       "share": 0.256
+      }
+     ],
+     "body_joint": [
+      {
+       "hex": "#a0ab9d",
+       "lab": [
+        68.7,
+        -6.5,
+        5.9
+       ],
+       "chroma": 8.7,
+       "munsell": "9.1GY 6.8/1.2",
+       "share": 0.531
+      },
+      {
+       "hex": "#bfcabc",
+       "lab": [
+        80.0,
+        -6.3,
+        5.7
+       ],
+       "chroma": 8.5,
+       "munsell": "9.4GY 8.0/1.1",
+       "share": 0.469
+      }
+     ],
+     "texture_sigmaL": 20.2,
+     "period_mm": [
+      null,
+      42
+     ],
+     "swatch": "mat_middle_0.png",
+     "shadow_merged": true,
+     "shadow_share": 0.493
+    }
+   ]
+  },
+  {
+   "role": "top",
+   "wall_share": 0.077,
+   "materials": [
+    {
+     "mean": {
+      "hex": "#afb9ac",
+      "lab": [
+       74.1,
+       -6.1,
+       5.4
+      ],
+      "chroma": 8.1,
+      "munsell": "9.1GY 7.3/1.1"
+     },
+     "share": 1.0,
+     "palette": [
+      {
+       "hex": "#b0baad",
+       "lab": [
+        74.5,
+        -6.2,
+        5.6
+       ],
+       "chroma": 8.3,
+       "munsell": "9.1GY 7.4/1.0",
+       "share": 0.468
+      },
+      {
+       "hex": "#96a093",
+       "lab": [
+        64.9,
+        -6.2,
+        5.6
+       ],
+       "chroma": 8.3,
+       "munsell": "9.0GY 6.4/1.1",
+       "share": 0.298
+      },
+      {
+       "hex": "#cdd7cb",
+       "lab": [
+        85.0,
+        -5.7,
+        5.0
+       ],
+       "chroma": 7.6,
+       "munsell": "9.8GY 8.5/0.9",
+       "share": 0.234
+      }
+     ],
+     "body_joint": [
+      {
+       "hex": "#9ca797",
+       "lab": [
+        67.2,
+        -6.9,
+        6.9
+       ],
+       "chroma": 9.8,
+       "munsell": "8.4GY 6.6/1.3",
+       "share": 0.555
+      },
+      {
+       "hex": "#c0cbbb",
+       "lab": [
+        80.4,
+        -6.6,
+        6.6
+       ],
+       "chroma": 9.3,
+       "munsell": "8.6GY 8.0/1.2",
+       "share": 0.445
+      }
+     ],
+     "texture_sigmaL": 8.1,
+     "period_mm": [
+      null,
+      null
+     ],
+     "swatch": "mat_top_0.png",
+     "shadow_merged": true,
+     "shadow_share": 0.329
+    }
+   ]
+  },
+  {
+   "role": "roof_add",
+   "wall_share": 0.249,
+   "materials": [
+    {
+     "mean": {
+      "hex": "#a19e99",
+      "lab": [
+       65.3,
+       -0.1,
+       3.3
+      ],
+      "chroma": 3.3,
+      "munsell": "2.2Y 6.4/0.4"
+     },
+     "share": 0.924,
+     "palette": [
+      {
+       "hex": "#dcdad2",
+       "lab": [
+        87.1,
+        -0.8,
+        4.1
+       ],
+       "chroma": 4.1,
+       "munsell": "5.7Y 8.7/0.5",
+       "share": 0.456
+      },
+      {
+       "hex": "#94918c",
+       "lab": [
+        60.3,
+        0.3,
+        3.2
+       ],
+       "chroma": 3.2,
+       "munsell": "2.4Y 5.9/0.4",
+       "share": 0.287
+      },
+      {
+       "hex": "#4e4a48",
+       "lab": [
+        31.9,
+        1.0,
+        1.9
+       ],
+       "chroma": 2.1,
+       "munsell": "6.4YR 3.1/0.3",
+       "share": 0.257
+      }
+     ],
+     "body_joint": [
+      {
+       "hex": "#dcd9cf",
+       "lab": [
+        86.7,
+        -0.9,
+        5.4
+       ],
+       "chroma": 5.5,
+       "munsell": "4.9Y 8.6/0.6",
+       "share": 0.814
+      },
+      {
+       "hex": "#44393b",
+       "lab": [
+        25.0,
+        5.3,
+        0.2
+       ],
+       "chroma": 5.3,
+       "munsell": "1.2R 2.5/0.9",
+       "share": 0.186
+      }
+     ],
+     "texture_sigmaL": 23.9,
+     "period_mm": [
+      null,
+      null
+     ],
+     "swatch": "mat_roof_add_0.png",
+     "shadow_merged": true,
+     "shadow_share": 0.384
+    },
+    {
+     "mean": {
+      "hex": "#ae9375",
+      "lab": [
+       62.6,
+       5.9,
+       19.4
+      ],
+      "chroma": 20.3,
+      "munsell": "9.1YR 6.2/3.2"
+     },
+     "share": 0.076,
+     "palette": [
+      {
+       "hex": "#b59674",
+       "lab": [
+        64.1,
+        6.5,
+        22.4
+       ],
+       "chroma": 23.4,
+       "munsell": "8.9YR 6.3/3.7",
+       "share": 0.724
+      },
+      {
+       "hex": "#6b5342",
+       "lab": [
+        37.4,
+        7.5,
+        13.6
+       ],
+       "chroma": 15.5,
+       "munsell": "7.0YR 3.7/2.4",
+       "share": 0.149
+      },
+      {
+       "hex": "#d9d0c1",
+       "lab": [
+        83.9,
+        0.5,
+        8.9
+       ],
+       "chroma": 8.9,
+       "munsell": "1.2Y 8.3/1.2",
+       "share": 0.127
+      }
+     ],
+     "body_joint": [
+      {
+       "hex": "#a68970",
+       "lab": [
+        59.2,
+        7.4,
+        17.6
+       ],
+       "chroma": 19.1,
+       "munsell": "7.6YR 5.8/3.1",
+       "share": 1.0
+      }
+     ],
+     "texture_sigmaL": 13.9,
+     "period_mm": [
+      null,
+      null
+     ],
+     "swatch": "mat_roof_add_1.png",
+     "shadow_merged": false,
+     "shadow_share": 0.0
+    }
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "cls": "sign",
+   "module": "base",
+   "score": 0.725,
+   "box": [
+    138,
+    2373,
+    30,
+    27
+   ],
+   "main": [
+    {
+     "hex": "#53524c",
+     "lab": [
+      34.9,
+      -0.9,
+      3.7
+     ],
+     "chroma": 3.8,
+     "munsell": "8.5Y 3.4/0.5",
+     "share": 0.69
+    },
+    {
+     "hex": "#393a39",
+     "lab": [
+      24.4,
+      -0.7,
+      0.9
+     ],
+     "chroma": 1.1,
+     "munsell": "9.5GY 2.4/0.2",
+     "share": 0.31
+    }
+   ]
+  },
+  {
+   "cls": "sign",
+   "module": "middle",
+   "score": 0.654,
+   "box": [
+    0,
+    1355,
+    23,
+    55
+   ],
+   "main": [
+    {
+     "hex": "#d2d7da",
+     "lab": [
+      85.7,
+      -1.3,
+      -2.2
+     ],
+     "chroma": 2.6,
+     "munsell": "0.5PB 8.5/0.7",
+     "share": 0.82
+    },
+    {
+     "hex": "#6b6b70",
+     "lab": [
+      45.4,
+      0.7,
+      -2.4
+     ],
+     "chroma": 2.5,
+     "munsell": "8.7PB 4.5/0.7",
+     "share": 0.18
+    }
+   ]
+  },
+  {
+   "cls": "sign",
+   "module": "top",
+   "score": 0.521,
+   "box": [
+    0,
+    584,
+    103,
+    39
+   ],
+   "main": [
+    {
+     "hex": "#d9dee0",
+     "lab": [
+      88.2,
+      -1.4,
+      -1.4
+     ],
+     "chroma": 1.9,
+     "munsell": "8.0B 8.8/0.6",
+     "share": 0.662
+    },
+    {
+     "hex": "#50525a",
+     "lab": [
+      35.0,
+      1.1,
+      -4.9
+     ],
+     "chroma": 5.0,
+     "munsell": "6.4PB 3.4/1.0",
+     "share": 0.338
+    }
+   ]
+  },
+  {
+   "cls": "letters",
+   "module": "middle",
+   "score": 0.739,
+   "box": [
+    265,
+    1472,
+    25,
+    14
+   ],
+   "main": [
+    {
+     "hex": "#d2d7d8",
+     "lab": [
+      85.5,
+      -1.3,
+      -1.2
+     ],
+     "chroma": 1.7,
+     "munsell": "4.3B 8.5/0.4",
+     "share": 0.582
+    },
+    {
+     "hex": "#838589",
+     "lab": [
+      55.6,
+      -0.3,
+      -2.4
+     ],
+     "chroma": 2.4,
+     "munsell": "5.1PB 5.4/0.6",
+     "share": 0.418
+    }
+   ]
+  },
+  {
+   "cls": "letters",
+   "module": "middle",
+   "score": 0.665,
+   "box": [
+    207,
+    1004,
+    384,
+    217
+   ],
+   "main": [
+    {
+     "hex": "#a4a499",
+     "lab": [
+      67.0,
+      -1.9,
+      5.4
+     ],
+     "chroma": 5.7,
+     "munsell": "0.7GY 6.6/0.7",
+     "share": 0.521
+    },
+    {
+     "hex": "#474641",
+     "lab": [
+      29.5,
+      -0.4,
+      3.1
+     ],
+     "chroma": 3.1,
+     "munsell": "8.1Y 2.9/0.5",
+     "share": 0.479
+    }
+   ]
+  },
+  {
+   "cls": "letters",
+   "module": "middle",
+   "score": 0.561,
+   "box": [
+    280,
+    711,
+    21,
+    316
+   ],
+   "main": [
+    {
+     "hex": "#878f94",
+     "lab": [
+      58.9,
+      -1.9,
+      -3.5
+     ],
+     "chroma": 4.0,
+     "munsell": "9.8B 5.8/1.1",
+     "share": 0.728
+    },
+    {
+     "hex": "#484f53",
+     "lab": [
+      33.2,
+      -1.9,
+      -3.0
+     ],
+     "chroma": 3.6,
+     "munsell": "7.6B 3.3/0.8",
+     "share": 0.272
+    }
+   ]
+  },
+  {
+   "cls": "letters",
+   "module": "middle",
+   "score": 0.545,
+   "box": [
+    411,
+    768,
+    29,
+    259
+   ],
+   "main": [
+    {
+     "hex": "#7f8d98",
+     "lab": [
+      57.9,
+      -2.5,
+      -7.8
+     ],
+     "chroma": 8.2,
+     "munsell": "1.2PB 5.7/2.1",
+     "share": 0.525
+    },
+    {
+     "hex": "#51575d",
+     "lab": [
+      36.8,
+      -1.4,
+      -4.1
+     ],
+     "chroma": 4.3,
+     "munsell": "1.5PB 3.6/1.0",
+     "share": 0.475
+    }
+   ]
+  },
+  {
+   "cls": "ac",
+   "module": "middle",
+   "score": 0.937,
+   "box": [
+    114,
+    1436,
+    182,
+    144
+   ],
+   "main": [
+    {
+     "hex": "#717472",
+     "lab": [
+      48.5,
+      -1.4,
+      0.4
+     ],
+     "chroma": 1.4,
+     "munsell": "3.3G 4.8/0.3",
+     "share": 0.514
+    },
+    {
+     "hex": "#cbd0cd",
+     "lab": [
+      82.9,
+      -2.1,
+      0.9
+     ],
+     "chroma": 2.3,
+     "munsell": "4.9G 8.3/0.3",
+     "share": 0.486
+    }
+   ]
+  },
+  {
+   "cls": "ac",
+   "module": "top",
+   "score": 0.902,
+   "box": [
+    399,
+    308,
+    145,
+    117
+   ],
+   "main": [
+    {
+     "hex": "#3a3330",
+     "lab": [
+      22.0,
+      2.1,
+      3.2
+     ],
+     "chroma": 3.8,
+     "munsell": "6.0YR 2.2/0.7",
+     "share": 0.552
+    },
+    {
+     "hex": "#a8a298",
+     "lab": [
+      66.9,
+      0.3,
+      6.0
+     ],
+     "chroma": 6.0,
+     "munsell": "2.0Y 6.6/0.8",
+     "share": 0.448
+    }
+   ]
+  },
+  {
+   "cls": "ac",
+   "module": "base",
+   "score": 0.704,
+   "box": [
+    160,
+    2113,
+    172,
+    108
+   ],
+   "main": [
+    {
+     "hex": "#0a0b0d",
+     "lab": [
+      2.9,
+      0.2,
+      -1.0
+     ],
+     "chroma": 1.0,
+     "munsell": "N0.3",
+     "share": 0.853
+    },
+    {
+     "hex": "#212120",
+     "lab": [
+      12.8,
+      -0.2,
+      1.0
+     ],
+     "chroma": 1.0,
+     "munsell": "0.6GY 1.2/0.1",
+     "share": 0.147
+    }
+   ]
+  },
+  {
+   "cls": "ac",
+   "module": "top",
+   "score": 0.704,
+   "box": [
+    425,
+    404,
+    154,
+    71
+   ],
+   "main": [
+    {
+     "hex": "#33302e",
+     "lab": [
+      20.3,
+      1.0,
+      1.7
+     ],
+     "chroma": 1.9,
+     "munsell": "9.1YR 2.0/0.3",
+     "share": 0.648
+    },
+    {
+     "hex": "#b7b7b1",
+     "lab": [
+      74.3,
+      -1.4,
+      3.0
+     ],
+     "chroma": 3.3,
+     "munsell": "0.8GY 7.3/0.4",
+     "share": 0.352
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "base",
+   "score": 0.892,
+   "box": [
+    0,
+    1777,
+    32,
+    612
+   ],
+   "main": [
+    {
+     "hex": "#313233",
+     "lab": [
+      20.7,
+      -0.1,
+      -0.8
+     ],
+     "chroma": 0.8,
+     "munsell": "0.2PB 2.0/0.2",
+     "share": 0.529
+    },
+    {
+     "hex": "#929694",
+     "lab": [
+      61.7,
+      -1.8,
+      0.8
+     ],
+     "chroma": 2.0,
+     "munsell": "6.6G 6.1/0.3",
+     "share": 0.471
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.873,
+   "box": [
+    22,
+    435,
+    33,
+    592
+   ],
+   "main": [
+    {
+     "hex": "#a9aeb0",
+     "lab": [
+      70.7,
+      -1.4,
+      -1.8
+     ],
+     "chroma": 2.3,
+     "munsell": "7.4B 7.0/0.6",
+     "share": 0.705
+    },
+    {
+     "hex": "#5e636b",
+     "lab": [
+      41.9,
+      -0.4,
+      -5.1
+     ],
+     "chroma": 5.1,
+     "munsell": "3.9PB 4.1/1.2",
+     "share": 0.295
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "base",
+   "score": 0.747,
+   "box": [
+    599,
+    2083,
+    18,
+    317
+   ],
+   "main": [
+    {
+     "hex": "#a0a199",
+     "lab": [
+      66.0,
+      -1.6,
+      3.9
+     ],
+     "chroma": 4.2,
+     "munsell": "2.6GY 6.5/0.5",
+     "share": 0.527
+    },
+    {
+     "hex": "#4d4a47",
+     "lab": [
+      31.8,
+      0.3,
+      2.6
+     ],
+     "chroma": 2.6,
+     "munsell": "0.9Y 3.1/0.4",
+     "share": 0.473
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.743,
+   "box": [
+    14,
+    926,
+    23,
+    431
+   ],
+   "main": [
+    {
+     "hex": "#7d858e",
+     "lab": [
+      55.1,
+      -0.9,
+      -5.9
+     ],
+     "chroma": 5.9,
+     "munsell": "2.9PB 5.4/1.6",
+     "share": 0.578
+    },
+    {
+     "hex": "#3b3f49",
+     "lab": [
+      26.8,
+      0.6,
+      -6.7
+     ],
+     "chroma": 6.7,
+     "munsell": "5.3PB 2.6/1.3",
+     "share": 0.422
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "roof_add",
+   "score": 0.738,
+   "box": [
+    0,
+    0,
+    67,
+    507
+   ],
+   "main": [
+    {
+     "hex": "#bec1bf",
+     "lab": [
+      77.7,
+      -1.3,
+      0.4
+     ],
+     "chroma": 1.3,
+     "munsell": "3.9G 7.7/0.2",
+     "share": 0.783
+    },
+    {
+     "hex": "#565759",
+     "lab": [
+      37.0,
+      0.0,
+      -1.5
+     ],
+     "chroma": 1.5,
+     "munsell": "4.5PB 3.6/0.3",
+     "share": 0.217
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.729,
+   "box": [
+    587,
+    655,
+    23,
+    372
+   ],
+   "main": [
+    {
+     "hex": "#c0c3bd",
+     "lab": [
+      78.3,
+      -1.8,
+      2.3
+     ],
+     "chroma": 2.9,
+     "munsell": "7.0GY 7.8/0.4",
+     "share": 0.654
+    },
+    {
+     "hex": "#5e5e5c",
+     "lab": [
+      39.9,
+      -0.5,
+      1.3
+     ],
+     "chroma": 1.4,
+     "munsell": "0.5GY 3.9/0.2",
+     "share": 0.346
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.709,
+   "box": [
+    184,
+    808,
+    18,
+    623
+   ],
+   "main": [
+    {
+     "hex": "#d6d9d8",
+     "lab": [
+      86.4,
+      -1.2,
+      0.3
+     ],
+     "chroma": 1.2,
+     "munsell": "1.9BG 8.6/0.2",
+     "share": 0.631
+    },
+    {
+     "hex": "#68696c",
+     "lab": [
+      44.4,
+      0.1,
+      -1.8
+     ],
+     "chroma": 1.8,
+     "munsell": "5.9PB 4.4/0.4",
+     "share": 0.369
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.674,
+   "box": [
+    0,
+    1616,
+    198,
+    623
+   ],
+   "main": [
+    {
+     "hex": "#7d7b71",
+     "lab": [
+      51.6,
+      -1.4,
+      5.7
+     ],
+     "chroma": 5.8,
+     "munsell": "7.8Y 5.0/0.8",
+     "share": 0.645
+    },
+    {
+     "hex": "#29292a",
+     "lab": [
+      16.7,
+      0.3,
+      -0.9
+     ],
+     "chroma": 1.0,
+     "munsell": "8.0PB 1.6/0.1",
+     "share": 0.355
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "top",
+   "score": 0.629,
+   "box": [
+    561,
+    20,
+    58,
+    603
+   ],
+   "main": [
+    {
+     "hex": "#c7c2b2",
+     "lab": [
+      78.4,
+      -1.3,
+      8.9
+     ],
+     "chroma": 8.9,
+     "munsell": "4.8Y 7.8/1.1",
+     "share": 0.801
+    },
+    {
+     "hex": "#726d67",
+     "lab": [
+      46.3,
+      1.1,
+      3.7
+     ],
+     "chroma": 3.9,
+     "munsell": "1.3Y 4.5/0.6",
+     "share": 0.199
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.616,
+   "box": [
+    0,
+    936,
+    14,
+    495
+   ],
+   "main": [
+    {
+     "hex": "#c6c8c4",
+     "lab": [
+      80.3,
+      -1.4,
+      1.7
+     ],
+     "chroma": 2.2,
+     "munsell": "7.0GY 8.0/0.3",
+     "share": 0.81
+    },
+    {
+     "hex": "#4c4e52",
+     "lab": [
+      33.2,
+      0.0,
+      -2.5
+     ],
+     "chroma": 2.5,
+     "munsell": "4.5PB 3.3/0.5",
+     "share": 0.19
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.599,
+   "box": [
+    0,
+    1212,
+    23,
+    623
+   ],
+   "main": [
+    {
+     "hex": "#44403b",
+     "lab": [
+      27.4,
+      0.6,
+      4.0
+     ],
+     "chroma": 4.0,
+     "munsell": "2.2Y 2.7/0.6",
+     "share": 0.53
+    },
+    {
+     "hex": "#a0a09a",
+     "lab": [
+      65.8,
+      -1.4,
+      3.4
+     ],
+     "chroma": 3.7,
+     "munsell": "0.7GY 6.5/0.4",
+     "share": 0.47
+    }
+   ]
+  },
+  {
+   "cls": "pipe",
+   "module": "middle",
+   "score": 0.563,
+   "box": [
+    0,
+    452,
+    12,
+    575
+   ],
+   "main": [
+    {
+     "hex": "#cdd0d4",
+     "lab": [
+      83.5,
+      -0.3,
+      -2.3
+     ],
+     "chroma": 2.3,
+     "munsell": "4.5PB 8.3/0.8",
+     "share": 0.735
+    },
+    {
+     "hex": "#575a61",
+     "lab": [
+      38.2,
+      0.4,
+      -4.6
+     ],
+     "chroma": 4.6,
+     "munsell": "5.2PB 3.8/1.0",
+     "share": 0.265
+    }
+   ]
+  },
+  {
+   "cls": "awning",
+   "module": "middle",
+   "score": 0.829,
+   "box": [
+    205,
+    636,
+    378,
+    180
+   ],
+   "main": [
+    {
+     "hex": "#252e34",
+     "lab": [
+      18.5,
+      -2.5,
+      -5.1
+     ],
+     "chroma": 5.7,
+     "munsell": "8.3B 1.8/1.2",
+     "share": 0.673
+    },
+    {
+     "hex": "#14191e",
+     "lab": [
+      8.5,
+      -1.1,
+      -4.2
+     ],
+     "chroma": 4.4,
+     "munsell": "N0.8",
+     "share": 0.327
+    }
+   ]
+  },
+  {
+   "cls": "awning",
+   "module": "base",
+   "score": 0.737,
+   "box": [
+    195,
+    2258,
+    185,
+    36
+   ],
+   "main": [
+    {
+     "hex": "#060609",
+     "lab": [
+      1.7,
+      0.2,
+      -1.3
+     ],
+     "chroma": 1.3,
+     "munsell": "N0.2",
+     "share": 0.725
+    },
+    {
+     "hex": "#1d1d1e",
+     "lab": [
+      10.7,
+      0.2,
+      -0.7
+     ],
+     "chroma": 0.7,
+     "munsell": "7.9PB 1.0/0.1",
+     "share": 0.275
+    }
+   ]
+  },
+  {
+   "cls": "awning",
+   "module": "roof_add",
+   "score": 0.721,
+   "box": [
+    154,
+    0,
+    464,
+    192
+   ],
+   "main": [
+    {
+     "hex": "#2b2828",
+     "lab": [
+      16.3,
+      1.6,
+      0.5
+     ],
+     "chroma": 1.6,
+     "munsell": "9.4R 1.6/0.2",
+     "share": 0.695
+    },
+    {
+     "hex": "#b5aea4",
+     "lab": [
+      71.3,
+      1.0,
+      6.0
+     ],
+     "chroma": 6.1,
+     "munsell": "1.0Y 7.1/0.9",
+     "share": 0.305
+    }
+   ]
+  },
+  {
+   "cls": "awning",
+   "module": "middle",
+   "score": 0.672,
+   "box": [
+    18,
+    1483,
+    98,
+    118
+   ],
+   "main": [
+    {
+     "hex": "#666664",
+     "lab": [
+      43.1,
+      -0.5,
+      1.2
+     ],
+     "chroma": 1.3,
+     "munsell": "0.5GY 4.2/0.2",
+     "share": 0.671
+    },
+    {
+     "hex": "#d5d7d7",
+     "lab": [
+      85.9,
+      -0.9,
+      0.1
+     ],
+     "chroma": 1.0,
+     "munsell": "0.1B 8.6/0.1",
+     "share": 0.329
+    }
+   ]
+  },
+  {
+   "cls": "awning",
+   "module": "middle",
+   "score": 0.67,
+   "box": [
+    93,
+    1616,
+    139,
+    22
+   ],
+   "main": [
+    {
+     "hex": "#1a1c1f",
+     "lab": [
+      10.1,
+      -0.1,
+      -2.8
+     ],
+     "chroma": 2.8,
+     "munsell": "N1.0",
+     "share": 0.725
+    },
+    {
+     "hex": "#36393d",
+     "lab": [
+      23.9,
+      -0.6,
+      -2.4
+     ],
+     "chroma": 2.5,
+     "munsell": "2.5PB 2.4/0.6",
+     "share": 0.275
+    }
+   ]
+  },
+  {
+   "cls": "awning",
+   "module": "middle",
+   "score": 0.556,
+   "box": [
+    18,
+    1484,
+    287,
+    150
+   ],
+   "main": [
+    {
+     "hex": "#222427",
+     "lab": [
+      14.3,
+      -0.2,
+      -2.2
+     ],
+     "chroma": 2.2,
+     "munsell": "2.5PB 1.4/0.5",
+     "share": 0.731
+    },
+    {
+     "hex": "#676d6f",
+     "lab": [
+      45.6,
+      -2.0,
+      -1.8
+     ],
+     "chroma": 2.7,
+     "munsell": "4.9B 4.5/0.6",
+     "share": 0.269
+    }
+   ]
+  },
+  {
+   "cls": "awning",
+   "module": "base",
+   "score": 0.506,
+   "box": [
+    326,
+    2282,
+    185,
+    118
+   ],
+   "main": [
+    {
+     "hex": "#0a0e12",
+     "lab": [
+      3.8,
+      -0.2,
+      -2.7
+     ],
+     "chroma": 2.7,
+     "munsell": "N0.4",
+     "share": 0.574
+    },
+    {
+     "hex": "#111519",
+     "lab": [
+      6.6,
+      -0.8,
+      -3.2
+     ],
+     "chroma": 3.3,
+     "munsell": "N0.6",
+     "share": 0.426
+    }
+   ]
+  },
+  {
+   "cls": "railing",
+   "module": "middle",
+   "score": 0.943,
+   "box": [
+    214,
+    1726,
+    387,
+    173
+   ],
+   "main": [
+    {
+     "hex": "#414446",
+     "lab": [
+      28.5,
+      -0.7,
+      -1.9
+     ],
+     "chroma": 2.0,
+     "munsell": "8.1B 2.8/0.4",
+     "share": 0.658
+    },
+    {
+     "hex": "#9da19d",
+     "lab": [
+      65.8,
+      -1.9,
+      1.6
+     ],
+     "chroma": 2.5,
+     "munsell": "0.6G 6.5/0.4",
+     "share": 0.342
+    }
+   ]
+  },
+  {
+   "cls": "railing",
+   "module": "middle",
+   "score": 0.854,
+   "box": [
+    199,
+    999,
+    93,
+    28
+   ],
+   "main": [
+    {
+     "hex": "#767470",
+     "lab": [
+      49.0,
+      -0.4,
+      2.8
+     ],
+     "chroma": 2.9,
+     "munsell": "4.0Y 4.8/0.3",
+     "share": 0.502
+    },
+    {
+     "hex": "#2e2d2a",
+     "lab": [
+      18.5,
+      0.1,
+      1.9
+     ],
+     "chroma": 1.9,
+     "munsell": "7.0Y 1.8/0.3",
+     "share": 0.498
+    }
+   ]
+  },
+  {
+   "cls": "grille",
+   "module": "middle",
+   "score": 0.57,
+   "box": [
+    201,
+    685,
+    81,
+    292
+   ],
+   "main": [
+    {
+     "hex": "#756c62",
+     "lab": [
+      46.2,
+      1.7,
+      6.8
+     ],
+     "chroma": 7.1,
+     "munsell": "0.5Y 4.5/1.0",
+     "share": 0.661
+    },
+    {
+     "hex": "#382e25",
+     "lab": [
+      19.6,
+      3.3,
+      7.2
+     ],
+     "chroma": 7.9,
+     "munsell": "0.1Y 1.9/1.3",
+     "share": 0.339
+    }
+   ]
+  },
+  {
+   "cls": "grille",
+   "module": "middle",
+   "score": 0.57,
+   "box": [
+    300,
+    808,
+    124,
+    249
+   ],
+   "main": [
+    {
+     "hex": "#8e958f",
+     "lab": [
+      60.9,
+      -3.5,
+      2.1
+     ],
+     "chroma": 4.1,
+     "munsell": "1.6G 6.0/0.6",
+     "share": 0.747
+    },
+    {
+     "hex": "#363632",
+     "lab": [
+      22.4,
+      -0.6,
+      2.3
+     ],
+     "chroma": 2.4,
+     "munsell": "0.6GY 2.2/0.5",
+     "share": 0.253
+    }
+   ]
+  },
+  {
+   "cls": "shutter",
+   "module": "base",
+   "score": 0.834,
+   "box": [
+    0,
+    2192,
+    134,
+    208
+   ],
+   "main": [
+    {
+     "hex": "#2c2822",
+     "lab": [
+      16.2,
+      0.6,
+      4.7
+     ],
+     "chroma": 4.7,
+     "munsell": "3.8Y 1.6/0.7",
+     "share": 0.54
+    },
+    {
+     "hex": "#1e1b16",
+     "lab": [
+      9.8,
+      0.5,
+      3.7
+     ],
+     "chroma": 3.7,
+     "munsell": "N1.0",
+     "share": 0.46
+    }
+   ]
+  },
+  {
+   "cls": "shutter",
+   "module": "base",
+   "score": 0.808,
+   "box": [
+    203,
+    2290,
+    107,
+    110
+   ],
+   "main": [
+    {
+     "hex": "#0c0d0e",
+     "lab": [
+      3.5,
+      0.2,
+      -0.8
+     ],
+     "chroma": 0.8,
+     "munsell": "N0.3",
+     "share": 0.624
+    },
+    {
+     "hex": "#131518",
+     "lab": [
+      6.6,
+      -0.2,
+      -2.2
+     ],
+     "chroma": 2.2,
+     "munsell": "N0.7",
+     "share": 0.376
+    }
+   ]
+  },
+  {
+   "cls": "shutter",
+   "module": "roof_add",
+   "score": 0.659,
+   "box": [
+    24,
+    173,
+    124,
+    95
+   ],
+   "main": [
+    {
+     "hex": "#343535",
+     "lab": [
+      22.1,
+      -0.5,
+      -0.0
+     ],
+     "chroma": 0.5,
+     "munsell": "6.0BG 2.2/0.1",
+     "share": 0.512
+    },
+    {
+     "hex": "#2b2b29",
+     "lab": [
+      17.5,
+      -0.6,
+      1.5
+     ],
+     "chroma": 1.6,
+     "munsell": "0.6GY 1.7/0.2",
+     "share": 0.488
+    }
+   ]
+  },
+  {
+   "cls": "shutter",
+   "module": "roof_add",
+   "score": 0.648,
+   "box": [
+    162,
+    237,
+    117,
+    101
+   ],
+   "main": [
+    {
+     "hex": "#1d1e1d",
+     "lab": [
+      11.1,
+      -0.7,
+      0.2
+     ],
+     "chroma": 0.7,
+     "munsell": "8.6GY 1.1/0.2",
+     "share": 0.506
+    },
+    {
+     "hex": "#272828",
+     "lab": [
+      16.0,
+      -0.4,
+      0.2
+     ],
+     "chroma": 0.4,
+     "munsell": "5.4BG 1.6/0.1",
+     "share": 0.494
+    }
+   ]
+  },
+  {
+   "cls": "shutter",
+   "module": "top",
+   "score": 0.543,
+   "box": [
+    589,
+    189,
+    34,
+    301
+   ],
+   "main": [
+    {
+     "hex": "#cba366",
+     "lab": [
+      69.4,
+      7.3,
+      37.2
+     ],
+     "chroma": 37.9,
+     "munsell": "0.3Y 6.8/5.7",
+     "share": 0.58
+    },
+    {
+     "hex": "#947350",
+     "lab": [
+      50.9,
+      8.3,
+      24.5
+     ],
+     "chroma": 25.9,
+     "munsell": "8.8YR 5.0/4.0",
+     "share": 0.42
+    }
+   ]
+  },
+  {
+   "cls": "storefront",
+   "module": "middle",
+   "score": 0.843,
+   "box": [
+    428,
+    910,
+    84,
+    117
+   ],
+   "main": [
+    {
+     "hex": "#877b6e",
+     "lab": [
+      52.5,
+      2.1,
+      9.3
+     ],
+     "chroma": 9.5,
+     "munsell": "9.9YR 5.1/1.4",
+     "share": 0.741
+    },
+    {
+     "hex": "#3d3834",
+     "lab": [
+      23.8,
+      1.2,
+      3.5
+     ],
+     "chroma": 3.7,
+     "munsell": "9.9YR 2.4/0.6",
+     "share": 0.259
+    }
+   ]
+  },
+  {
+   "cls": "storefront",
+   "module": "middle",
+   "score": 0.689,
+   "box": [
+    443,
+    1552,
+    95,
+    283
+   ],
+   "main": [
+    {
+     "hex": "#333b3f",
+     "lab": [
+      24.1,
+      -1.9,
+      -4.1
+     ],
+     "chroma": 4.6,
+     "munsell": "6.4B 2.4/1.0",
+     "share": 0.921
+    },
+    {
+     "hex": "#a4aeaf",
+     "lab": [
+      70.4,
+      -3.3,
+      -1.7
+     ],
+     "chroma": 3.7,
+     "munsell": "1.7B 6.9/0.8",
+     "share": 0.079
+    }
+   ]
+  },
+  {
+   "cls": "storefront",
+   "module": "middle",
+   "score": 0.62,
+   "box": [
+    343,
+    1540,
+    82,
+    295
+   ],
+   "main": [
+    {
+     "hex": "#586269",
+     "lab": [
+      41.0,
+      -2.2,
+      -5.0
+     ],
+     "chroma": 5.5,
+     "munsell": "9.8B 4.0/1.3",
+     "share": 0.528
+    },
+    {
+     "hex": "#343b42",
+     "lab": [
+      24.5,
+      -1.2,
+      -4.9
+     ],
+     "chroma": 5.0,
+     "munsell": "1.1PB 2.4/1.2",
+     "share": 0.472
+    }
+   ]
+  },
+  {
+   "cls": "storefront",
+   "module": "base",
+   "score": 0.554,
+   "box": [
+    135,
+    2275,
+    67,
+    125
+   ],
+   "main": [
+    {
+     "hex": "#463f22",
+     "lab": [
+      26.7,
+      -1.7,
+      19.0
+     ],
+     "chroma": 19.0,
+     "munsell": "7.1Y 2.6/2.8",
+     "share": 0.669
+    },
+    {
+     "hex": "#353020",
+     "lab": [
+      20.1,
+      -1.2,
+      11.4
+     ],
+     "chroma": 11.4,
+     "munsell": "6.4Y 2.0/1.9",
+     "share": 0.331
+    }
+   ]
+  },
+  {
+   "cls": "storefront",
+   "module": "middle",
+   "score": 0.507,
+   "box": [
+    204,
+    1616,
+    124,
+    229
+   ],
+   "main": [
+    {
+     "hex": "#434548",
+     "lab": [
+      29.3,
+      -0.3,
+      -2.1
+     ],
+     "chroma": 2.2,
+     "munsell": "3.2PB 2.9/0.4",
+     "share": 0.724
+    },
+    {
+     "hex": "#999e9e",
+     "lab": [
+      64.8,
+      -1.7,
+      -0.7
+     ],
+     "chroma": 1.9,
+     "munsell": "8.9BG 6.4/0.4",
+     "share": 0.276
+    }
+   ]
+  },
+  {
+   "cls": "frame_alu",
+   "module": "middle",
+   "score": 0.702,
+   "box": [
+    428,
+    809,
+    93,
+    218
+   ],
+   "main": [
+    {
+     "hex": "#1b1c1f",
+     "lab": [
+      10.4,
+      0.2,
+      -1.8
+     ],
+     "chroma": 1.8,
+     "munsell": "N1.0",
+     "share": 0.63
+    },
+    {
+     "hex": "#747471",
+     "lab": [
+      48.8,
+      -0.7,
+      1.7
+     ],
+     "chroma": 1.8,
+     "munsell": "0.6GY 4.8/0.2",
+     "share": 0.37
+    }
+   ]
+  },
+  {
+   "cls": "glass",
+   "module": "middle",
+   "score": 0.702,
+   "box": [
+    428,
+    809,
+    93,
+    218
+   ],
+   "main": [
+    {
+     "hex": "#0f1114",
+     "lab": [
+      5.0,
+      0.2,
+      -2.2
+     ],
+     "chroma": 2.3,
+     "munsell": "N0.5",
+     "share": 0.428
+    },
+    {
+     "hex": "#323233",
+     "lab": [
+      20.9,
+      -0.1,
+      -0.3
+     ],
+     "chroma": 0.3,
+     "munsell": "8.2PB 2.1/0.1",
+     "share": 0.407
+    },
+    {
+     "hex": "#535759",
+     "lab": [
+      36.6,
+      -0.9,
+      -1.7
+     ],
+     "chroma": 1.9,
+     "munsell": "6.7B 3.6/0.4",
+     "share": 0.165
+    }
+   ]
+  },
+  {
+   "cls": "frame_alu",
+   "module": "middle",
+   "score": 0.53,
+   "box": [
+    201,
+    958,
+    79,
+    62
+   ],
+   "main": [
+    {
+     "hex": "#140f0f",
+     "lab": [
+      4.8,
+      1.6,
+      0.7
+     ],
+     "chroma": 1.8,
+     "munsell": "N0.5",
+     "share": 0.854
+    },
+    {
+     "hex": "#363338",
+     "lab": [
+      21.7,
+      2.4,
+      -2.7
+     ],
+     "chroma": 3.6,
+     "munsell": "4.4P 2.2/0.7",
+     "share": 0.146
+    }
+   ]
+  },
+  {
+   "cls": "glass",
+   "module": "middle",
+   "score": 0.53,
+   "box": [
+    201,
+    958,
+    79,
+    62
+   ],
+   "main": [
+    {
+     "hex": "#080a0e",
+     "lab": [
+      2.7,
+      0.2,
+      -2.2
+     ],
+     "chroma": 2.2,
+     "munsell": "N0.3",
+     "share": 0.462
+    },
+    {
+     "hex": "#0d0f14",
+     "lab": [
+      4.4,
+      0.5,
+      -3.2
+     ],
+     "chroma": 3.3,
+     "munsell": "N0.4",
+     "share": 0.423
+    },
+    {
+     "hex": "#161519",
+     "lab": [
+      7.1,
+      1.0,
+      -2.7
+     ],
+     "chroma": 2.9,
+     "munsell": "N0.7",
+     "share": 0.115
+    }
+   ]
+  },
+  {
+   "cls": "slot",
+   "module": "middle",
+   "score": 0.659,
+   "box": [
+    442,
+    1502,
+    53,
+    28
+   ],
+   "main": [
+    {
+     "hex": "#05080e",
+     "lab": [
+      2.1,
+      0.0,
+      -2.6
+     ],
+     "chroma": 2.6,
+     "munsell": "N0.2",
+     "share": 0.932
+    },
+    {
+     "hex": "#1b1f22",
+     "lab": [
+      11.5,
+      -0.8,
+      -2.6
+     ],
+     "chroma": 2.7,
+     "munsell": "7.9B 1.1/0.6",
+     "share": 0.068
+    }
+   ]
+  },
+  {
+   "cls": "slot",
+   "module": "middle",
+   "score": 0.598,
+   "box": [
+    307,
+    1475,
+    39,
+    25
+   ],
+   "main": [
+    {
+     "hex": "#0a0c10",
+     "lab": [
+      3.3,
+      0.2,
+      -2.2
+     ],
+     "chroma": 2.2,
+     "munsell": "N0.3",
+     "share": 0.946
+    },
+    {
+     "hex": "#353636",
+     "lab": [
+      22.5,
+      -0.4,
+      -0.3
+     ],
+     "chroma": 0.5,
+     "munsell": "6.0BG 2.2/0.1",
+     "share": 0.054
+    }
+   ]
+  },
+  {
+   "cls": "slot",
+   "module": "middle",
+   "score": 0.563,
+   "box": [
+    502,
+    1516,
+    35,
+    36
+   ],
+   "main": [
+    {
+     "hex": "#02050a",
+     "lab": [
+      1.3,
+      -0.0,
+      -2.2
+     ],
+     "chroma": 2.2,
+     "munsell": "N0.1",
+     "share": 0.895
+    },
+    {
+     "hex": "#0b0e13",
+     "lab": [
+      3.9,
+      -0.1,
+      -2.7
+     ],
+     "chroma": 2.8,
+     "munsell": "N0.4",
+     "share": 0.105
+    }
+   ]
+  },
+  {
+   "cls": "slot",
+   "module": "middle",
+   "score": 0.544,
+   "box": [
+    353,
+    1485,
+    41,
+    35
+   ],
+   "main": [
+    {
+     "hex": "#070a0f",
+     "lab": [
+      2.7,
+      -0.0,
+      -2.4
+     ],
+     "chroma": 2.4,
+     "munsell": "N0.3",
+     "share": 0.889
+    },
+    {
+     "hex": "#2c2f32",
+     "lab": [
+      19.2,
+      -0.4,
+      -2.1
+     ],
+     "chroma": 2.1,
+     "munsell": "0.4PB 1.9/0.5",
+     "share": 0.111
+    }
+   ]
+  },
+  {
+   "cls": "block",
+   "module": "middle",
+   "score": 0.89,
+   "box": [
+    202,
+    1120,
+    395,
+    307
+   ],
+   "main": [
+    {
+     "hex": "#879183",
+     "lab": [
+      59.0,
+      -6.2,
+      6.4
+     ],
+     "chroma": 8.9,
+     "munsell": "8.5GY 5.8/1.3",
+     "share": 0.588
+    },
+    {
+     "hex": "#b4beaf",
+     "lab": [
+      75.7,
+      -6.2,
+      6.2
+     ],
+     "chroma": 8.8,
+     "munsell": "8.3GY 7.5/1.1",
+     "share": 0.412
+    }
+   ]
+  },
+  {
+   "cls": "block",
+   "module": "top",
+   "score": 0.809,
+   "box": [
+    206,
+    404,
+    406,
+    366
+   ],
+   "main": [
+    {
+     "hex": "#a2ac9f",
+     "lab": [
+      69.3,
+      -6.1,
+      5.6
+     ],
+     "chroma": 8.3,
+     "munsell": "9.0GY 6.8/1.1",
+     "share": 0.52
+    },
+    {
+     "hex": "#c3cec0",
+     "lab": [
+      81.5,
+      -6.0,
+      5.3
+     ],
+     "chroma": 8.0,
+     "munsell": "9.4GY 8.1/1.1",
+     "share": 0.48
+    }
+   ]
+  },
+  {
+   "cls": "block",
+   "module": "middle",
+   "score": 0.807,
+   "box": [
+    190,
+    1875,
+    428,
+    168
+   ],
+   "main": [
+    {
+     "hex": "#979d8d",
+     "lab": [
+      64.0,
+      -5.1,
+      7.7
+     ],
+     "chroma": 9.3,
+     "munsell": "5.8GY 6.3/1.2",
+     "share": 0.616
+    },
+    {
+     "hex": "#696c5e",
+     "lab": [
+      44.9,
+      -3.7,
+      7.3
+     ],
+     "chroma": 8.2,
+     "munsell": "3.4GY 4.4/1.2",
+     "share": 0.384
+    }
+   ]
+  },
+  {
+   "cls": "frame",
+   "module": "middle",
+   "score": 0.731,
+   "box": [
+    224,
+    1616,
+    333,
+    251
+   ],
+   "main": [
+    {
+     "hex": "#656969",
+     "lab": [
+      44.0,
+      -1.3,
+      -0.9
+     ],
+     "chroma": 1.6,
+     "munsell": "7.6BG 4.3/0.3",
+     "share": 0.707
+    },
+    {
+     "hex": "#dbdfdc",
+     "lab": [
+      88.3,
+      -1.6,
+      0.8
+     ],
+     "chroma": 1.8,
+     "munsell": "3.0G 8.8/0.3",
+     "share": 0.293
+    }
+   ]
+  },
+  {
+   "cls": "frame",
+   "module": "middle",
+   "score": 0.688,
+   "box": [
+    305,
+    1494,
+    251,
+    280
+   ],
+   "main": [
+    {
+     "hex": "#303234",
+     "lab": [
+      20.8,
+      -0.6,
+      -1.3
+     ],
+     "chroma": 1.4,
+     "munsell": "0.4PB 2.0/0.4",
+     "share": 0.715
+    },
+    {
+     "hex": "#b6b7b2",
+     "lab": [
+      74.2,
+      -1.2,
+      2.7
+     ],
+     "chroma": 3.0,
+     "munsell": "4.1GY 7.3/0.3",
+     "share": 0.285
+    }
+   ]
+  },
+  {
+   "cls": "frame",
+   "module": "roof_add",
+   "score": 0.646,
+   "box": [
+    25,
+    138,
+    385,
+    205
+   ],
+   "main": [
+    {
+     "hex": "#3f3f3c",
+     "lab": [
+      26.5,
+      -0.6,
+      1.9
+     ],
+     "chroma": 2.0,
+     "munsell": "0.5GY 2.6/0.3",
+     "share": 0.554
+    },
+    {
+     "hex": "#232423",
+     "lab": [
+      14.1,
+      -0.6,
+      0.8
+     ],
+     "chroma": 1.0,
+     "munsell": "8.7GY 1.4/0.2",
+     "share": 0.446
+    }
+   ]
+  },
+  {
+   "cls": "frame",
+   "module": "middle",
+   "score": 0.519,
+   "box": [
+    209,
+    680,
+    350,
+    347
+   ],
+   "main": [
+    {
+     "hex": "#131619",
+     "lab": [
+      7.1,
+      -0.5,
+      -2.5
+     ],
+     "chroma": 2.5,
+     "munsell": "N0.7",
+     "share": 0.77
+    },
+    {
+     "hex": "#6e6e6b",
+     "lab": [
+      46.5,
+      -0.7,
+      1.8
+     ],
+     "chroma": 2.0,
+     "munsell": "0.5GY 4.5/0.2",
+     "share": 0.23
+    }
+   ]
+  },
+  {
+   "cls": "column",
+   "module": "base",
+   "score": 0.81,
+   "box": [
+    511,
+    2134,
+    88,
+    266
+   ],
+   "main": [
+    {
+     "hex": "#151012",
+     "lab": [
+      5.2,
+      2.2,
+      0.0
+     ],
+     "chroma": 2.2,
+     "munsell": "N0.5",
+     "share": 0.786
+    },
+    {
+     "hex": "#3a3332",
+     "lab": [
+      22.0,
+      2.6,
+      2.0
+     ],
+     "chroma": 3.3,
+     "munsell": "1.0YR 2.2/0.6",
+     "share": 0.214
+    }
+   ]
+  },
+  {
+   "cls": "column",
+   "module": "middle",
+   "score": 0.638,
+   "box": [
+    7,
+    808,
+    182,
+    623
+   ],
+   "main": [
+    {
+     "hex": "#495469",
+     "lab": [
+      35.6,
+      1.1,
+      -13.4
+     ],
+     "chroma": 13.4,
+     "munsell": "5.0PB 3.5/2.9",
+     "share": 0.582
+    },
+    {
+     "hex": "#b1b2b0",
+     "lab": [
+      72.3,
+      -0.5,
+      0.7
+     ],
+     "chroma": 0.8,
+     "munsell": "6.8GY 7.2/0.1",
+     "share": 0.418
+    }
+   ]
+  },
+  {
+   "cls": "column",
+   "module": "middle",
+   "score": 0.535,
+   "box": [
+    603,
+    407,
+    20,
+    620
+   ],
+   "main": [
+    {
+     "hex": "#22212a",
+     "lab": [
+      13.3,
+      2.4,
+      -5.6
+     ],
+     "chroma": 6.1,
+     "munsell": "8.8PB 1.3/1.1",
+     "share": 0.616
+    },
+    {
+     "hex": "#46474b",
+     "lab": [
+      30.2,
+      0.3,
+      -2.4
+     ],
+     "chroma": 2.5,
+     "munsell": "6.3PB 3.0/0.5",
+     "share": 0.384
+    }
+   ]
+  },
+  {
+   "cls": "column",
+   "module": "middle",
+   "score": 0.501,
+   "box": [
+    0,
+    404,
+    207,
+    623
+   ],
+   "main": [
+    {
+     "hex": "#515a6f",
+     "lab": [
+      38.3,
+      1.3,
+      -13.0
+     ],
+     "chroma": 13.0,
+     "munsell": "5.5PB 3.8/2.9",
+     "share": 0.796
+    },
+    {
+     "hex": "#868d9b",
+     "lab": [
+      58.6,
+      0.1,
+      -8.0
+     ],
+     "chroma": 8.0,
+     "munsell": "5.4PB 5.7/2.3",
+     "share": 0.204
+    }
+   ]
+  }
+ ],
+ "vector_elements": [
+  {
+   "cls": "slot",
+   "module": "base",
+   "shape": "capsule",
+   "w": 0.698,
+   "h": 0.316,
+   "main": [
+    {
+     "hex": "#0f1215",
+     "lab": [
+      5.3,
+      -0.2,
+      -2.1
+     ],
+     "chroma": 2.1,
+     "munsell": "N0.5",
+     "share": 0.912
+    },
+    {
+     "hex": "#46453f",
+     "lab": [
+      29.3,
+      -0.9,
+      3.7
+     ],
+     "chroma": 3.8,
+     "munsell": "8.5Y 2.9/0.6",
+     "share": 0.088
+    }
+   ]
+  },
+  {
+   "cls": "ledge",
+   "module": "base",
+   "shape": "rect",
+   "w": 1.336,
+   "h": 0.249,
+   "main": [
+    {
+     "hex": "#272926",
+     "lab": [
+      16.3,
+      -1.6,
+      1.4
+     ],
+     "chroma": 2.1,
+     "munsell": "6.6GY 1.6/0.5",
+     "share": 0.743
+    },
+    {
+     "hex": "#7a7c71",
+     "lab": [
+      51.4,
+      -2.8,
+      5.4
+     ],
+     "chroma": 6.0,
+     "munsell": "3.0GY 5.1/0.9",
+     "share": 0.257
+    }
+   ]
+  },
+  {
+   "cls": "window",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.868,
+   "h": 1.183,
+   "main": [
+    {
+     "hex": "#323231",
+     "lab": [
+      20.7,
+      -0.0,
+      0.5
+     ],
+     "chroma": 0.5,
+     "munsell": "0.5GY 2.1/0.1",
+     "share": 0.515
+    },
+    {
+     "hex": "#91938a",
+     "lab": [
+      60.5,
+      -2.4,
+      4.6
+     ],
+     "chroma": 5.2,
+     "munsell": "3.9GY 5.9/0.7",
+     "share": 0.485
+    }
+   ]
+  },
+  {
+   "cls": "window",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.868,
+   "h": 0.871,
+   "main": [
+    {
+     "hex": "#35393d",
+     "lab": [
+      23.9,
+      -0.8,
+      -3.1
+     ],
+     "chroma": 3.2,
+     "munsell": "0.7PB 2.4/0.7",
+     "share": 0.723
+    },
+    {
+     "hex": "#999d9c",
+     "lab": [
+      64.5,
+      -1.7,
+      0.4
+     ],
+     "chroma": 1.8,
+     "munsell": "3.1BG 6.3/0.3",
+     "share": 0.277
+    }
+   ]
+  },
+  {
+   "cls": "grille",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.868,
+   "h": 1.183,
+   "main": [
+    {
+     "hex": "#323231",
+     "lab": [
+      20.7,
+      -0.0,
+      0.5
+     ],
+     "chroma": 0.5,
+     "munsell": "0.5GY 2.1/0.1",
+     "share": 0.515
+    },
+    {
+     "hex": "#91938a",
+     "lab": [
+      60.5,
+      -2.4,
+      4.6
+     ],
+     "chroma": 5.2,
+     "munsell": "3.9GY 5.9/0.7",
+     "share": 0.485
+    }
+   ]
+  },
+  {
+   "cls": "frame",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.775,
+   "h": 0.806,
+   "main": [
+    {
+     "hex": "#2d2f30",
+     "lab": [
+      19.3,
+      -0.7,
+      -1.0
+     ],
+     "chroma": 1.2,
+     "munsell": "5.3B 1.9/0.3",
+     "share": 0.554
+    },
+    {
+     "hex": "#90948d",
+     "lab": [
+      60.7,
+      -2.7,
+      3.1
+     ],
+     "chroma": 4.1,
+     "munsell": "7.2GY 6.0/0.6",
+     "share": 0.446
+    }
+   ]
+  },
+  {
+   "cls": "frame",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.775,
+   "h": 0.806,
+   "main": [
+    {
+     "hex": "#3a3e42",
+     "lab": [
+      26.0,
+      -1.0,
+      -3.0
+     ],
+     "chroma": 3.2,
+     "munsell": "0.8PB 2.6/0.7",
+     "share": 0.736
+    },
+    {
+     "hex": "#a0a4a3",
+     "lab": [
+      67.2,
+      -1.7,
+      0.4
+     ],
+     "chroma": 1.8,
+     "munsell": "3.3BG 6.6/0.3",
+     "share": 0.264
+    }
+   ]
+  },
+  {
+   "cls": "pilaster",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.084,
+   "h": 0.871,
+   "main": [
+    {
+     "hex": "#4b4e50",
+     "lab": [
+      33.1,
+      -0.7,
+      -1.5
+     ],
+     "chroma": 1.7,
+     "munsell": "8.3B 3.3/0.4",
+     "share": 0.565
+    },
+    {
+     "hex": "#abb0af",
+     "lab": [
+      71.3,
+      -1.8,
+      -0.2
+     ],
+     "chroma": 1.8,
+     "munsell": "4.7BG 7.1/0.3",
+     "share": 0.435
+    }
+   ]
+  },
+  {
+   "cls": "pilaster",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.444,
+   "h": 1.793,
+   "main": [
+    {
+     "hex": "#4a5466",
+     "lab": [
+      35.4,
+      1.0,
+      -12.0
+     ],
+     "chroma": 12.0,
+     "munsell": "4.7PB 3.5/2.5",
+     "share": 0.603
+    },
+    {
+     "hex": "#b3b4b3",
+     "lab": [
+      73.3,
+      -0.7,
+      0.3
+     ],
+     "chroma": 0.8,
+     "munsell": "0.6G 7.2/0.1",
+     "share": 0.397
+    }
+   ]
+  },
+  {
+   "cls": "fin",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.051,
+   "h": 1.026,
+   "main": [
+    {
+     "hex": "#888f90",
+     "lab": [
+      58.8,
+      -2.2,
+      -1.8
+     ],
+     "chroma": 2.8,
+     "munsell": "2.1B 5.8/0.6",
+     "share": 0.699
+    },
+    {
+     "hex": "#313537",
+     "lab": [
+      21.9,
+      -1.1,
+      -1.9
+     ],
+     "chroma": 2.2,
+     "munsell": "5.9B 2.2/0.5",
+     "share": 0.301
+    }
+   ]
+  },
+  {
+   "cls": "ledge",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.868,
+   "h": 0.295,
+   "main": [
+    {
+     "hex": "#8f9491",
+     "lab": [
+      60.9,
+      -2.3,
+      0.8
+     ],
+     "chroma": 2.5,
+     "munsell": "4.5G 6.0/0.4",
+     "share": 0.78
+    },
+    {
+     "hex": "#28292a",
+     "lab": [
+      16.4,
+      -0.0,
+      -1.1
+     ],
+     "chroma": 1.1,
+     "munsell": "9.8B 1.6/0.2",
+     "share": 0.22
+    }
+   ]
+  },
+  {
+   "cls": "ledge",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.868,
+   "h": 0.295,
+   "main": [
+    {
+     "hex": "#909586",
+     "lab": [
+      60.9,
+      -5.1,
+      7.6
+     ],
+     "chroma": 9.1,
+     "munsell": "5.3GY 6.0/1.1",
+     "share": 0.759
+    },
+    {
+     "hex": "#4e4f47",
+     "lab": [
+      33.2,
+      -2.2,
+      4.7
+     ],
+     "chroma": 5.2,
+     "munsell": "2.0GY 3.3/0.7",
+     "share": 0.241
+    }
+   ]
+  },
+  {
+   "cls": "balcony_wall",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.868,
+   "h": 1.051,
+   "main": [
+    {
+     "hex": "#999e94",
+     "lab": [
+      64.6,
+      -3.9,
+      4.7
+     ],
+     "chroma": 6.1,
+     "munsell": "6.7GY 6.3/0.8",
+     "share": 0.768
+    },
+    {
+     "hex": "#3d3c3a",
+     "lab": [
+      25.5,
+      -0.0,
+      1.5
+     ],
+     "chroma": 1.5,
+     "munsell": "5.1Y 2.5/0.2",
+     "share": 0.232
+    }
+   ]
+  },
+  {
+   "cls": "planter",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.868,
+   "h": 0.271,
+   "main": [
+    {
+     "hex": "#929888",
+     "lab": [
+      61.8,
+      -5.2,
+      7.7
+     ],
+     "chroma": 9.2,
+     "munsell": "5.7GY 6.1/1.2",
+     "share": 0.738
+    },
+    {
+     "hex": "#56574e",
+     "lab": [
+      36.7,
+      -2.7,
+      5.3
+     ],
+     "chroma": 6.0,
+     "munsell": "1.8GY 3.6/0.8",
+     "share": 0.262
+    }
+   ]
+  },
+  {
+   "cls": "ac",
+   "module": "middle",
+   "shape": "rect",
+   "w": 0.377,
+   "h": 0.209,
+   "main": [
+    {
+     "hex": "#636665",
+     "lab": [
+      42.9,
+      -1.3,
+      0.1
+     ],
+     "chroma": 1.3,
+     "munsell": "0.1BG 4.2/0.3",
+     "share": 0.563
+    },
+    {
+     "hex": "#c1c5c3",
+     "lab": [
+      79.1,
+      -1.9,
+      0.6
+     ],
+     "chroma": 2.0,
+     "munsell": "7.0G 7.9/0.3",
+     "share": 0.437
+    }
+   ]
+  },
+  {
+   "cls": "balcony_wall",
+   "module": "top",
+   "shape": "rect",
+   "w": 1.373,
+   "h": 0.731,
+   "main": [
+    {
+     "hex": "#b5bcae",
+     "lab": [
+      75.3,
+      -4.8,
+      6.0
+     ],
+     "chroma": 7.7,
+     "munsell": "7.0GY 7.5/1.0",
+     "share": 0.564
+    },
+    {
+     "hex": "#4e525e",
+     "lab": [
+      35.1,
+      0.8,
+      -7.4
+     ],
+     "chroma": 7.5,
+     "munsell": "5.9PB 3.4/1.5",
+     "share": 0.436
+    }
+   ]
+  },
+  {
+   "cls": "planter",
+   "module": "top",
+   "shape": "rect",
+   "w": 0.913,
+   "h": 0.731,
+   "main": [
+    {
+     "hex": "#b5bcad",
+     "lab": [
+      75.2,
+      -5.1,
+      6.6
+     ],
+     "chroma": 8.3,
+     "munsell": "6.7GY 7.5/1.1",
+     "share": 0.805
+    },
+    {
+     "hex": "#33302d",
+     "lab": [
+      20.1,
+      0.7,
+      2.1
+     ],
+     "chroma": 2.2,
+     "munsell": "1.5Y 2.0/0.4",
+     "share": 0.195
+    }
+   ]
+  },
+  {
+   "cls": "window",
+   "module": "roof_add",
+   "shape": "rect",
+   "w": 1.054,
+   "h": 0.667,
+   "main": [
+    {
+     "hex": "#1a1b1c",
+     "lab": [
+      9.5,
+      0.1,
+      -1.3
+     ],
+     "chroma": 1.3,
+     "munsell": "N0.9",
+     "share": 0.881
+    },
+    {
+     "hex": "#989696",
+     "lab": [
+      62.2,
+      0.6,
+      0.4
+     ],
+     "chroma": 0.7,
+     "munsell": "2.8R 6.1/0.2",
+     "share": 0.119
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "photo": "IMG_1317",
+ "id": "B1",
+ "size": [
+  2400,
+  1576
+ ],
+ "method": "bands",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1199
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1199,
+   "y1": 1576
+  },
+  {
+   "role": "typical",
+   "y0": 0,
+   "y1": 1199
+  }
+ ],
+ "typical_idx": [
+  1
+ ],
+ "typical_repeat": 1,
+ "px_per_m": 399.67,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   51,
+   1150
+  ],
+  [
+   1250,
+   1576
+  ]
+ ]
+}

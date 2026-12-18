@@ -1,0 +1,41 @@
+{
+ "photo": "IMG_0693",
+ "id": "B1",
+ "size": [
+  1072,
+  2059
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1430
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1430,
+   "y1": 2059
+  },
+  {
+   "role": "middle",
+   "y0": 0,
+   "y1": 1430
+  }
+ ],
+ "typical_idx": [],
+ "typical_repeat": 0,
+ "px_per_m": 476.67,
+ "scale_source": "assumed floor height",
+ "bands": [
+  [
+   422,
+   1058
+  ],
+  [
+   1619,
+   2049
+  ]
+ ],
+ "same_as": null
+}

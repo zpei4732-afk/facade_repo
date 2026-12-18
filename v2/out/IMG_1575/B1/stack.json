@@ -1,0 +1,45 @@
+{
+ "photo": "IMG_1575",
+ "id": "B1",
+ "size": [
+  2352,
+  2006
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1290
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1290,
+   "y1": 2006
+  },
+  {
+   "role": "middle",
+   "y0": 0,
+   "y1": 1290
+  }
+ ],
+ "typical_idx": [],
+ "typical_repeat": 0,
+ "px_per_m": 430.0,
+ "scale_source": "assumed floor height",
+ "bands": [
+  [
+   516,
+   677
+  ],
+  [
+   875,
+   983
+  ],
+  [
+   1226,
+   2006
+  ]
+ ],
+ "same_as": null
+}

@@ -1,0 +1,30 @@
+{
+ "photo": "IMG_0686",
+ "id": "B1",
+ "size": [
+  2250,
+  1599
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [],
+ "modules": [
+  {
+   "role": "fence",
+   "y0": 0,
+   "y1": 1599
+  }
+ ],
+ "typical_idx": [],
+ "typical_repeat": 0,
+ "px_per_m": 533.0,
+ "scale_source": "assumed floor height",
+ "bands": [
+  [
+   118,
+   630
+  ]
+ ],
+ "same_as": null
+}

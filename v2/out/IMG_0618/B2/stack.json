@@ -1,0 +1,64 @@
+{
+ "photo": "IMG_0618",
+ "id": "B2",
+ "size": [
+  567,
+  2400
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1650,
+  1060,
+  470
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1650,
+   "y1": 2400
+  },
+  {
+   "role": "typical",
+   "y0": 1060,
+   "y1": 1650
+  },
+  {
+   "role": "typical",
+   "y0": 470,
+   "y1": 1060
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 470
+  }
+ ],
+ "typical_idx": [
+  1,
+  2
+ ],
+ "typical_repeat": 2,
+ "px_per_m": 196.67,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   216,
+   562
+  ],
+  [
+   815,
+   1137
+  ],
+  [
+   1429,
+   1762
+  ],
+  [
+   2201,
+   2400
+  ]
+ ],
+ "same_as": null
+}

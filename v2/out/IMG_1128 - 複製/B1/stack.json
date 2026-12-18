@@ -1,0 +1,64 @@
+{
+ "photo": "IMG_1128 - 複製",
+ "id": "B1",
+ "size": [
+  952,
+  2356
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1720,
+  1050,
+  420
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1720,
+   "y1": 2356
+  },
+  {
+   "role": "typical",
+   "y0": 1050,
+   "y1": 1720
+  },
+  {
+   "role": "typical",
+   "y0": 420,
+   "y1": 1050
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 420
+  }
+ ],
+ "typical_idx": [
+  1,
+  2
+ ],
+ "typical_repeat": 2,
+ "px_per_m": 216.67,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   0,
+   164
+  ],
+  [
+   454,
+   898
+  ],
+  [
+   1138,
+   1586
+  ],
+  [
+   1831,
+   2310
+  ]
+ ],
+ "same_as": null
+}

@@ -1,0 +1,98 @@
+{
+ "photo": "IMG_1127 - 複製",
+ "id": "B1s",
+ "size": [
+  562,
+  2327
+ ],
+ "method": "periodic P=286 +depth-snap",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  2068,
+  1809,
+  1507,
+  1192,
+  927,
+  620,
+  365,
+  70
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 2068,
+   "y1": 2327
+  },
+  {
+   "role": "typical",
+   "y0": 1809,
+   "y1": 2068
+  },
+  {
+   "role": "typical",
+   "y0": 1507,
+   "y1": 1809
+  },
+  {
+   "role": "typical",
+   "y0": 1192,
+   "y1": 1507
+  },
+  {
+   "role": "typical",
+   "y0": 927,
+   "y1": 1192
+  },
+  {
+   "role": "typical",
+   "y0": 620,
+   "y1": 927
+  },
+  {
+   "role": "typical",
+   "y0": 365,
+   "y1": 620
+  },
+  {
+   "role": "typical",
+   "y0": 70,
+   "y1": 365
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 70
+  }
+ ],
+ "typical_idx": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "typical_repeat": 7,
+ "px_per_m": 98.33,
+ "scale_source": "typical floor = 3.0 m",
+ "bands": [
+  [
+   1204,
+   1408
+  ],
+  [
+   1457,
+   1748
+  ],
+  [
+   1785,
+   2028
+  ],
+  [
+   2073,
+   2264
+  ]
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "photo": "IMG_0952",
+ "id": "B1",
+ "size": [
+  621,
+  2236
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1790,
+  1000
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1790,
+   "y1": 2236
+  },
+  {
+   "role": "middle",
+   "y0": 1000,
+   "y1": 1790
+  },
+  {
+   "role": "top",
+   "y0": 0,
+   "y1": 1000
+  }
+ ],
+ "typical_idx": [],
+ "typical_repeat": 0,
+ "px_per_m": 263.33,
+ "scale_source": "assumed floor height",
+ "bands": [
+  [
+   954,
+   1337
+  ],
+  [
+   1409,
+   1721
+  ],
+  [
+   1902,
+   2199
+  ]
+ ],
+ "same_as": null
+}

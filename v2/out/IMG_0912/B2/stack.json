@@ -1,0 +1,38 @@
+{
+ "photo": "IMG_0912",
+ "id": "B2",
+ "size": [
+  1513,
+  2387
+ ],
+ "method": "manual",
+ "roof_y": 750,
+ "facade_top": 750,
+ "cuts": [],
+ "modules": [
+  {
+   "role": "middle",
+   "y0": 750,
+   "y1": 2387
+  }
+ ],
+ "typical_idx": [],
+ "typical_repeat": 0,
+ "px_per_m": 545.67,
+ "scale_source": "assumed floor height",
+ "bands": [
+  [
+   53,
+   318
+  ],
+  [
+   767,
+   936
+  ],
+  [
+   1551,
+   2134
+  ]
+ ],
+ "same_as": null
+}

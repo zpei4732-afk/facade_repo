@@ -1,0 +1,41 @@
+{
+ "photo": "IMG_1387",
+ "id": "B2",
+ "size": [
+  2039,
+  2400
+ ],
+ "method": "manual",
+ "roof_y": null,
+ "facade_top": 0,
+ "cuts": [
+  1640
+ ],
+ "modules": [
+  {
+   "role": "base",
+   "y0": 1640,
+   "y1": 2400
+  },
+  {
+   "role": "middle",
+   "y0": 0,
+   "y1": 1640
+  }
+ ],
+ "typical_idx": [],
+ "typical_repeat": 0,
+ "px_per_m": 546.67,
+ "scale_source": "assumed floor height",
+ "bands": [
+  [
+   276,
+   1872
+  ],
+  [
+   2273,
+   2400
+  ]
+ ],
+ "same_as": null
+}
